@@ -1,0 +1,1640 @@
+{
+  "property": {
+    "id": "istra_novigrad_maestral",
+    "name": "Aminess Vival Maestral Hotel",
+    "type": "hotel",
+    "category": "family",
+    "stars": 4,
+    "location": {
+      "city": "Novigrad",
+      "region": "Istra",
+      "country": "Croatia",
+      "address": "Terre 2",
+      "coordinates": {
+        "lat": 45.31535,
+        "lng": 13.575187
+      },
+      "distance_to_center_m": 800,
+      "distance_to_beach_m": 100
+    },
+    "open_period": "year_round",
+    "season_period": {
+      "from": "",
+      "to": ""
+    },
+    "tags": [
+      "elevator",
+      "parking_extra_charge",
+      "bicycle_storage",
+      "ev_station",
+      "conference_facilities",
+      "wi_fi",
+      "fittness",
+      "wellness",
+      "turkish_bath",
+      "massage_parloue",
+      "outdoor_pool",
+      "indoor_pool",
+      "laundry_service",
+      "car_rental",
+      "private_beach",
+      "beach_towel_rental",
+      "sunbathing_terrace",
+      "hear_dresser",
+      "newspapers",
+      "shuttle",
+      "pets_allowed",
+      "child_playroom",
+      "main_restaurant",
+      "ala_carte",
+      "vegan_option",
+      "tavern",
+      "snack_bar",
+      "beach_bar",
+      "lobby_bar",
+      "pool_bar",
+      "beach_club",
+      "mini_golf",
+      "tennis",
+      "walking_paths",
+      "water_sports",
+      "animation",
+      "excursion"
+    ]
+  },
+  "operations": {
+    "reception_hours": "24\/7",
+    "check_in": "15:00",
+    "check_out": "10:00",
+    "contact": {
+      "email": "maestral@aminess.com",
+      "phone": "+385 52 858 630",
+      "whatsapp": ""
+    },
+    "payment_methods": [
+      "visa",
+      "mastercard",
+      "maestro",
+      "diners",
+      "cash"
+    ]
+  },
+  "units": [
+    {
+      "id": "istra_novigrad_maestral:unit:comfort_double_room",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Comfort dvokrevetna soba",
+        "en": "Comfort double room",
+        "de": "Comfort Doppelzimmer",
+        "it": "Camera doppia Comfort",
+        "sl": "Comfort dvoposteljna soba"
+      },
+      "type": "double",
+      "size_m2": {
+        "min": 20,
+        "max": 23
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 3,
+        "min_adults": 1,
+        "max_adults": 3,
+        "min_children": 0,
+        "max_children": 2,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "none"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "single",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "80",
+                "length": "200"
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "baby_cot",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "Baby cot and extra bed cannot be used at the same time.",
+                "hr": "Dje\u010dji kreveti\u0107 i pomo\u0107ni le\u017eaj nije mogu\u0107e koristiti istovremeno.",
+                "de": "Babybett und Zustellbett k\u00f6nnen nicht gleichzeitig genutzt werden.",
+                "it": "La culla e il letto aggiuntivo non possono essere utilizzati contemporaneamente.",
+                "sl": "Otro\u0161ke posteljice in dodatnega le\u017ei\u0161\u010da ni mogo\u010de uporabljati hkrati."
+              }
+            }
+          ]
+        }
+      ],
+      "view": "park",
+      "features": [
+        "bath_wc",
+        "extra_bed",
+        "air_conditioner",
+        "hair_drier",
+        "toiletries",
+        "bath_robe",
+        "slippers",
+        "mini_bar",
+        "kettle",
+        "safety_box",
+        "keycard_entry",
+        "tv",
+        "tv_satellite",
+        "dial_phone",
+        "internet",
+        "wi_fi",
+        "loundry_service",
+        "room_service",
+        "baby_cot",
+        "pets_frendly",
+        "non_smoking_room"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral:unit:comfort_family_suite",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Comfort obiteljski suite",
+        "en": "Comfort family suite",
+        "de": "Comfort Familiensuite",
+        "it": "Suite familiare Comfort",
+        "sl": "Comfort dru\u017einski suite"
+      },
+      "type": "suite",
+      "size_m2": {
+        "min": 35,
+        "max": 35
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 4,
+        "min_adults": 1,
+        "max_adults": 3,
+        "min_children": 0,
+        "max_children": 3,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "living_room_only"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "baby_cot",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        },
+        {
+          "room": "living_room",
+          "beds": [
+            {
+              "type": "single",
+              "quantity": 2,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "80",
+                "length": "200"
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        }
+      ],
+      "view": "park",
+      "features": [
+        "bath_wc",
+        "extra_bed",
+        "air_conditioner",
+        "hair_drier",
+        "toiletries",
+        "bath_robe",
+        "slippers",
+        "mini_bar",
+        "coffee_maker",
+        "kettle",
+        "safety_box",
+        "keycard_entry",
+        "tv_satellite",
+        "dial_phone",
+        "internet",
+        "wi_fi",
+        "loundry_service",
+        "room_service",
+        "baby_cot",
+        "pets_frendly",
+        "non_smoking_room"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84,
+        "recommended_for_mobility_issues": true
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral:unit:standard_double_room",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Standard dvokrevetna soba",
+        "en": "Standard double room",
+        "de": "Standard Doppelzimmer",
+        "it": "Camera doppia Standard",
+        "sl": "Standard dvoposteljna soba"
+      },
+      "type": "double",
+      "size_m2": {
+        "min": 19,
+        "max": 23
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 2,
+        "min_adults": 1,
+        "max_adults": 2,
+        "min_children": 0,
+        "max_children": 1,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "none"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        }
+      ],
+      "view": "park",
+      "features": [
+        "bath_wc",
+        "air_conditioner",
+        "hair_drier",
+        "toiletries",
+        "bath_robe",
+        "slippers",
+        "mini_bar",
+        "kettle",
+        "safety_box",
+        "keycard_entry",
+        "tv",
+        "tv_satellite",
+        "dial_phone",
+        "internet",
+        "wi_fi",
+        "loundry_service",
+        "room_service",
+        "pets_frendly",
+        "non_smoking_room"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral:unit:superior_double_room_with_balcony",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Superior dvokrevetna soba s balkonom",
+        "en": "Superior double room with balcony",
+        "de": "Superior Doppelzimmer mit Balkon",
+        "it": "Camera doppia Superior con balcone",
+        "sl": "Superior dvoposteljna soba z balkonom"
+      },
+      "type": "double",
+      "size_m2": {
+        "min": 19,
+        "max": 23
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 3,
+        "min_adults": 1,
+        "max_adults": 3,
+        "min_children": 0,
+        "max_children": 2,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "none"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "single",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "80",
+                "length": "200"
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "baby_cot",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "Baby cot and extra bed cannot be used at the same time.",
+                "hr": "Dje\u010dji kreveti\u0107 i pomo\u0107ni le\u017eaj nije mogu\u0107e koristiti istovremeno.",
+                "de": "Babybett und Zustellbett k\u00f6nnen nicht gleichzeitig genutzt werden.",
+                "it": "La culla e il letto aggiuntivo non possono essere utilizzati contemporaneamente.",
+                "sl": "Otro\u0161ke posteljice in dodatnega le\u017ei\u0161\u010da ni mogo\u010de uporabljati hkrati."
+              }
+            }
+          ]
+        }
+      ],
+      "view": "park",
+      "has_balcony": true,
+      "features": [
+        "view_park",
+        "balcony",
+        "bath_wc",
+        "extra_bed",
+        "air_conditioner",
+        "hair_drier",
+        "toiletries",
+        "bath_robe",
+        "slippers",
+        "mini_bar",
+        "kettle",
+        "keycard_entry",
+        "safety_box",
+        "tv",
+        "tv_satellite",
+        "dial_phone",
+        "wi_fi",
+        "internet",
+        "room_service",
+        "loundry_service",
+        "baby_cot",
+        "pets_frendly",
+        "non_smoking_room"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral:unit:superior_double_room_with_sea_view_balcony",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Superior dvokrevetna soba s balkonom, pogled more",
+        "en": "Superior double room with sea view balcony",
+        "de": "Superior Doppelzimmer mit Balkon, Meerblick",
+        "it": "Camera doppia Superior con balcone vista mare",
+        "sl": "Superior dvoposteljna soba z balkonom, pogled na morje"
+      },
+      "type": "double",
+      "size_m2": {
+        "min": 19,
+        "max": 23
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 3,
+        "min_adults": 1,
+        "max_adults": 3,
+        "min_children": 0,
+        "max_children": 2,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "none"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "single",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "80",
+                "length": "200"
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "baby_cot",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "Baby cot and extra bed cannot be used at the same time.",
+                "hr": "Dje\u010dji kreveti\u0107 i pomo\u0107ni le\u017eaj nije mogu\u0107e koristiti istovremeno.",
+                "de": "Babybett und Zustellbett k\u00f6nnen nicht gleichzeitig genutzt werden.",
+                "it": "La culla e il letto aggiuntivo non possono essere utilizzati contemporaneamente.",
+                "sl": "Otro\u0161ke posteljice in dodatnega le\u017ei\u0161\u010da ni mogo\u010de uporabljati hkrati."
+              }
+            }
+          ]
+        }
+      ],
+      "view": "sea",
+      "has_balcony": true,
+      "features": [
+        "view_sea",
+        "balcony",
+        "bath_wc",
+        "extra_bed",
+        "air_conditioner",
+        "hair_drier",
+        "toiletries",
+        "bath_robe",
+        "slippers",
+        "mini_bar",
+        "kettle",
+        "safety_box",
+        "keycard_entry",
+        "tv",
+        "tv_satellite",
+        "dial_phone",
+        "internet",
+        "wi_fi",
+        "loundry_service",
+        "room_service",
+        "baby_cot",
+        "pets_frendly",
+        "non_smoking_room"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral:unit:superior_double_room_with_seaside_balcony",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Superior dvokrevetna soba s balkonom, morska strana",
+        "en": "Superior double room with seaside balcony",
+        "de": "Superior Doppelzimmer mit Balkon, Meerseite",
+        "it": "Camera doppia Superior con balcone lato mare",
+        "sl": "Superior dvoposteljna soba z balkonom, morska stran"
+      },
+      "type": "double",
+      "size_m2": {
+        "min": 19,
+        "max": 23
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 3,
+        "min_adults": 1,
+        "max_adults": 3,
+        "min_children": 0,
+        "max_children": 2,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "none"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "single",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "80",
+                "length": "200"
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "baby_cot",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "Baby cot and extra bed cannot be used at the same time.",
+                "hr": "Dje\u010dji kreveti\u0107 i pomo\u0107ni le\u017eaj nije mogu\u0107e koristiti istovremeno.",
+                "de": "Babybett und Zustellbett k\u00f6nnen nicht gleichzeitig genutzt werden.",
+                "it": "La culla e il letto aggiuntivo non possono essere utilizzati contemporaneamente.",
+                "sl": "Otro\u0161ke posteljice in dodatnega le\u017ei\u0161\u010da ni mogo\u010de uporabljati hkrati."
+              }
+            }
+          ]
+        }
+      ],
+      "view": "sea_side",
+      "has_balcony": true,
+      "features": [
+        "room_service",
+        "loundry_service",
+        "extra_bed",
+        "baby_cot",
+        "seaside",
+        "balcony",
+        "air_conditioner",
+        "bath_wc",
+        "hair_drier",
+        "mini_bar",
+        "kettle",
+        "safety_box",
+        "tv",
+        "tv_satellite",
+        "dial_phone",
+        "internet",
+        "wi_fi",
+        "bath_robe",
+        "toiletries",
+        "slippers",
+        "pets_frendly",
+        "keycard_entry",
+        "non_smoking_room"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral:unit:superior_family_room_with_seaside_balcony",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Superior obiteljska soba s balkonom, morska strana",
+        "en": "Superior family room with seaside balcony",
+        "de": "Superior Familienzimmer mit Balkon, Meerseite",
+        "it": "Camera familiare Superior con balcone lato mare",
+        "sl": "Superior dru\u017einska soba z balkonom, morska stran"
+      },
+      "type": "family",
+      "size_m2": {
+        "min": 40,
+        "max": 40
+      },
+      "occupancy": {
+        "min_total": 2,
+        "max_total": 5,
+        "min_adults": 1,
+        "max_adults": 4,
+        "min_children": 0,
+        "max_children": 4,
+        "standard_total": 4
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 2,
+          "to": 2
+        },
+        "bathrooms": {
+          "from": 2,
+          "to": 2
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "none"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "baby_cot",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        },
+        {
+          "room": "bedroom_2",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "single",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "80",
+                "length": "200"
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        }
+      ],
+      "view": "sea_side",
+      "has_balcony": true,
+      "features": [
+        "seaside",
+        "balcony",
+        "two_bedrooms",
+        "extra_bed",
+        "bath_wc",
+        "air_conditioner",
+        "hair_drier",
+        "toiletries",
+        "bath_robe",
+        "slippers",
+        "mini_bar",
+        "kettle",
+        "safety_box",
+        "keycard_entry",
+        "tv",
+        "tv_satellite",
+        "dial_phone",
+        "internet",
+        "wi_fi",
+        "loundry_service",
+        "room_service",
+        "baby_cot",
+        "pets_frendly",
+        "non_smoking_room",
+        "two_bathrooms"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral:unit:superior_suite_with_seaside_balcony",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Superior suite s balkonom, morska strana",
+        "en": "Superior suite with seaside balcony",
+        "de": "Superior Suite mit Balkon, Meerseite",
+        "it": "Superior suite con balcone lato mare",
+        "sl": "Superior suite z balkonom, morska stran"
+      },
+      "type": "suite",
+      "size_m2": {
+        "min": 37,
+        "max": 37
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 4,
+        "min_adults": 1,
+        "max_adults": 3,
+        "min_children": 0,
+        "max_children": 3,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "living_room_only"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double",
+              "quantity": 1,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        },
+        {
+          "room": "living_room",
+          "beds": [
+            {
+              "type": "sofa_bed",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "140",
+                "length": "200"
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "baby_cot",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "en": "",
+                "hr": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        }
+      ],
+      "view": "sea_side",
+      "has_balcony": true,
+      "features": [
+        "seaside",
+        "balcony",
+        "bath_wc",
+        "extra_bed",
+        "air_conditioner",
+        "hair_drier",
+        "toiletries",
+        "bath_robe",
+        "slippers",
+        "mini_bar",
+        "coffee_maker",
+        "kettle",
+        "keycard_entry",
+        "safety_box",
+        "tv",
+        "tv_satellite",
+        "dial_phone",
+        "internet",
+        "wi_fi",
+        "loundry_service",
+        "room_service",
+        "baby_cot",
+        "pets_frendly",
+        "non_smoking_room"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 84,
+        "recommended_for_mobility_issues": true
+      }
+    }
+  ],
+  "gastro_venues": [
+    {
+      "id": "istra_novigrad_maestral_la_gradela",
+      "notes": {
+        "en": "Our bar and grill, located at the beach&#39;s edge, will keep you happy and refreshed as you enjoy your time by the sea.",
+        "hr": "Sjednite tik do mora. Ku\u0161ajte lagane, osvje\u017eavaju\u0107e salate od plodova mora ili neku finu ribu ili odrezak s ro\u0161tilja. Odaberite ne\u0161to zanimljivo iz vinske karte. U\u017eivajte u povjetarcu i pogledu s terase.",
+        "de": "Unsere Bar und Grill, gleich neben dem Strandrand, bietet Ihnen Genuss und Erfrischung w\u00e4hrend Sie sich im Meer vergn\u00fcgen.",
+        "it": "Il nostro bar e grill, situato sulla spiaggia, vi offrir\u00e0 piacere e freschezza mentre godete del mare.",
+        "sl": "Na\u0161 bar in grill, ki se nahaja ob robu pla\u017ee, vas bo razveseljeval in osve\u017eeval, medtem ko boste u\u017eivali ob morju."
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_restoran_oliveto",
+      "notes": {
+        "en": "Restaurant Oliveto serves an extensive buffet of traditional Croatian fare for lunch and dinner, with a huge choice of meats, fish and vegetable dishes, and fruit and cakes.",
+        "hr": "Restoran Oliveto poslu\u017euje rasko\u0161an \u0161vedski stol koji uklju\u010duje tradicionalna hrvatska jela te velika jela od mesa, ribe i povr\u0107a, vo\u0107a i kola\u010da. Birajte po svojem gu\u0161tu.",
+        "de": "Im Restaurant Oliveto wird ein reiches B\u00fcffet serviert mit traditionellen Kroatischen Gerichten und einer gro\u00dfen Auswahl an Fleisch-, Fisch- und Gem\u00fcsespeisen sowie Obst und Kuchen. W\u00e4hlen Sie nach eigenem Geschmack.",
+        "it": "Il ristorante Oliveto offre un ricco buffet che include piatti tradizionali croati, oltre a una vasta selezione di carne, pesce e verdure, insieme a frutta e dolci. Scegliete secondo il vostro gusto.",
+        "sl": "V restavraciji Oliveto vam za kosilo in ve\u010derjo postre\u017eejo z bogatim bifejem tradicionalne hrva\u0161ke hrane, z veliko izbiro mesa, ribjih in zelenjavnih jedi ter sadja in peciva. Izbira je va\u0161a."
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_oliveto_ala_carte_restoran",
+      "notes": {
+        "en": "At Oliveto, our chefs do their best to impress you with their skill. Pick your favorite among local dishes prepared to order. Have a great time for a special occasion or a romantic evening.",
+        "hr": "U Olivetu na\u0161i kuhari daju sve od sebe kako bi vas impresionirali svojim vje\u0161tinama. Odaberite svoje omiljeno jelo me\u0111u doma\u0107im jelima pripremljenima po narud\u017ebi. Po\u010dastite se za neki poseban povod ili romanti\u010dnu ve\u010deru.",
+        "de": "Lassen Sie sich in Oliveto von den F\u00e4higkeiten unserer Chefs beeindrucken. W\u00e4hlen Sie Ihre Lieblingsspeise von einem der landes\u00fcblichen Gerichten auf Bestellung. Egal ob Sie einen besonderen Anlass feiern oder einen romantischen Abend genie\u00dfen vollen.",
+        "it": "All&#39;Oliveto, i nostri chef danno il massimo per impressionarvi con le loro abilit\u00e0 culinarie. Scegliete il vostro piatto preferito tra le specialit\u00e0 locali preparate su ordinazione. Concedetevi un trattamento speciale per un&#39;occasione particolar",
+        "sl": "V restavraciji Oliveto se na\u0161i kuharski mojstri po svojih najbolj\u0161ih mo\u010deh trudijo, da bi vas navdu\u0161ili s svojimi spretnostmi. Izberite svojo najljub\u0161o jed med lokalnimi jedmi, pripravljenimi po naro\u010dilu. Zabavajte se ob posebni prilo\u017enosti ali rom"
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_frullie_bar",
+      "notes": {
+        "en": "Located right by the sea, Frulli Bar offers a wide selection of freshly squeezed juices and delicious smoothies \u2013 the perfect refreshment at any time.",
+        "hr": "Smje\u0161ten uz samo more, Frulli Bar nudi \u0161irok izbor svje\u017ee cije\u0111enih sokova i ukusnih smoothija \u2013 savr\u0161eno osvje\u017eenje u svakom trenutku.",
+        "de": "Direkt am Meer gelegen, Frulli Bar bietet eine gro\u00dfe Auswahl an frisch gepressten S\u00e4ften und leckeren Smoothies \u2013 die perfekte Erfrischung zu jeder Zeit.",
+        "it": "Situato proprio sul mare, Frulli Bar offre un\u2019ampia selezione di succhi freschi e deliziosi smoothie \u2013 il ristoro perfetto in ogni momento.",
+        "sl": "Nahaja se tik ob morju, Frulli Bar ponuja \u0161irok izbor sve\u017ee stisnjenih sokov in okusnih smutijev \u2013 popolna osve\u017eitev kadarkoli."
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_beach_volley_bar",
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_gusto_bar",
+      "notes": {
+        "en": "Grab a cocktail, snack, or an afternoon pick-me-up between two adventures. Our Gusto bar offers a great selection and attentive staff.",
+        "hr": "Zgrabite koktel, snack ili se na\u0111ite na kavi izme\u0111u dviju pustolovina. Na\u0161 Gusto bar nudi velik izbor i bri\u017eljivo osoblje.",
+        "de": "Holen Sie sich ein Cocktail, ein Snack oder trinken Sie Kaffee zwischen zwei Abenteuern. In unserer Gusto Bar gibt es eine gro\u00dfe Auswahl und nettes Personal.",
+        "it": "Prendete un cocktail, uno snack o incontratevi per un caff\u00e8 tra un\u2019avventura e l\u2019altra. Il nostro Gusto bar offre un&#39;ampia selezione e personale attento.",
+        "sl": "Privo\u0161\u010dite si koktajl, prigrizek ali popoldansko osve\u017eitev med dvema aktivnostma. Gusto bar ponuja veliko izbiro, streglo pa vas bo pozorno osebje."
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_punto_mare_bar",
+      "notes": {
+        "en": "Right next to our seawater tidal pool, Punto Mare offers ice cream, snacks, pizza, and cocktails.",
+        "hr": "Tik uz na\u0161 plimni bazen s morskom vodom Punto Mare nudi sladolede, snackove i koktele.",
+        "de": "Gleich neben unserem Tidepool mit Meerwasser bietet die Punto Mare Eiscreme, Snacks, Pizza und Cocktails.",
+        "it": "Proprio accanto alla nostra piscina a flusso con acqua di mare, la Punto Mare offre gelati, snack, pizze e cocktail.",
+        "sl": "Tik ob na\u0161em plimnem bazenu z morsko vodo Punto Mare ponuja sladoled, prigrizke, pizzo in koktajle."
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_pool_bar",
+      "notes": {
+        "en": "Take a break in the shade, or spend an enjoyable evening next to our hotel pool. Enjoy expertly mixed cocktails and bar food served all day.",
+        "hr": "Odmorite se u hladu ili provedite ugodnu ve\u010der uz hotelski bazen. U\u017eivajte u stru\u010dno mije\u0161anim koktelima i hrani iz bara koja se poslu\u017euje cijeli dan.",
+        "de": "Ruhen Sie sich im Schatten aus oder verbringen Sie einen sch\u00f6nen Abend neben dem Hotelpool. Genie\u00dfen Sie die geschickt gemischten Cocktails und das Essen aus der Bar, dass den ganzen Tag \u00fcber serviert wird.",
+        "it": "Rilassatevi all&#39;ombra o trascorrete una piacevole serata accanto alla piscina dell&#39;hotel. Godetevi cocktail preparati con maestria e cibo dal bar, serviti tutto il giorno.",
+        "sl": "Odpo\u010dijte si v senci ali pa pre\u017eivite prijeten ve\u010der ob na\u0161em hotelskem bazenu. U\u017eivajte v strokovno pripravljenih koktajlih in hrani, ki jo stre\u017eejo ves dan."
+      }
+    }
+  ],
+  "facilities": {
+    "pools": [
+      {
+        "name": "Outdoor Hotel Pool 1",
+        "type": "outdoor",
+        "water_type": "fresh",
+        "hours": "",
+        "length_m": null,
+        "depth_m": null,
+        "width_m": null,
+        "square_meters": 100,
+        "for_children": true,
+        "loungers_included": true,
+        "pool_bar": true,
+        "accessibility_note": "Entry via stairs only, no lift",
+        "notes": {
+          "en": "",
+          "hr": "",
+          "de": "",
+          "it": "",
+          "sl": ""
+        }
+      },
+      {
+        "name": "Outdoor Hotel Pool 2",
+        "type": "outdoor",
+        "water_type": "fresh",
+        "hours": "",
+        "length_m": null,
+        "depth_m": null,
+        "width_m": null,
+        "square_meters": 70,
+        "for_children": true,
+        "loungers_included": true,
+        "pool_bar": true,
+        "accessibility_note": "",
+        "notes": {
+          "en": "",
+          "hr": "",
+          "de": "",
+          "it": "",
+          "sl": ""
+        }
+      },
+      {
+        "name": "Punto Mare Pool",
+        "type": "outdoor",
+        "water_type": "sea",
+        "hours": "",
+        "length_m": null,
+        "depth_m": null,
+        "width_m": null,
+        "square_meters": 350,
+        "for_children": true,
+        "changing_rooms": true,
+        "pool_bar": true,
+        "accessibility_note": "30cm step with handrail",
+        "notes": {
+          "en": "",
+          "hr": "",
+          "de": "",
+          "it": "",
+          "sl": ""
+        }
+      },
+      {
+        "name": "Indoor SPA Pool",
+        "type": "indoor",
+        "water_type": "heated_sea",
+        "heated": true,
+        "hours": "08:00-21:00",
+        "length_m": 25,
+        "depth_m": null,
+        "width_m": 12,
+        "square_meters": null,
+        "for_children": true,
+        "loungers_included": true,
+        "showers": true,
+        "changing_rooms": true,
+        "accessibility_note": "Ramp at wellness entrance, stairs into pool",
+        "notes": {
+          "en": "",
+          "hr": "",
+          "de": "",
+          "it": "",
+          "sl": ""
+        }
+      }
+    ],
+    "beach": {
+      "pebble": true,
+      "rocky": true,
+      "concrete": true,
+      "distance_m": 100,
+      "loungers": "paid",
+      "lifeguard": true,
+      "showers": true,
+      "changing_rooms": true,
+      "beach_bar": true,
+      "water_sports": [
+        "windsurfing",
+        "banana",
+        "jet_ski",
+        "parasailing",
+        "crazy_ufo",
+        "tube",
+        "kayak",
+        "pedalo",
+        "aquapark_wibit"
+      ],
+      "pet_beach_nearby": true,
+      "wheelchair_path": true
+    },
+    "wellness": {
+      "available": true,
+      "hours": "08:00-21:00",
+      "contact": {
+        "phone": "+385 52 858 650",
+        "email": "wellness@aminess.com"
+      },
+      "reservation_required": true,
+      "features": [
+        "finnish_sauna",
+        "turkish_bath",
+        "bio_sauna",
+        "jacuzzi",
+        "ice_fountain",
+        "relaxation_area"
+      ],
+      "treatments": [
+        "massage",
+        "holistic_massage",
+        "facial",
+        "body_treatment",
+        "manicure",
+        "pedicure",
+        "vip_couple_spa",
+        "depilation",
+        "authentic_rituals"
+      ],
+      "external_guests_allowed": true,
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    "fitness": {
+      "available": true,
+      "hours": "08:00-21:00",
+      "equipment_brand": "Technogym",
+      "equipment_count": 30,
+      "min_age": 16,
+      "parental_consent_under_16": true,
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    "sports": [
+      {
+        "activity": "tennis",
+        "paid": true,
+        "reservation_required": true,
+        "quantity": 16,
+        "hours": ""
+      },
+      {
+        "activity": "football_grass",
+        "paid": true,
+        "reservation_required": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "football_synthetic",
+        "paid": true,
+        "reservation_required": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "mini_golf",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "trampoline",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "table_tennis",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "electric_scooter",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "padel",
+        "paid": true,
+        "reservation_required": true,
+        "quantity": 2,
+        "hours": ""
+      },
+      {
+        "activity": "street workout park",
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "multi-purpose sports court",
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "beach volley",
+        "quantity": null,
+        "hours": ""
+      }
+    ],
+    "kids": {
+      "kids_club": {
+        "available": true,
+        "name": "Mirami Fun Factory",
+        "age_from": 4,
+        "age_to": 10,
+        "hours": "09:00-12:00, 13:00-19:00",
+        "features": [
+          "art_room",
+          "space_room",
+          "lego_room",
+          "playdough_room",
+          "softplay",
+          "climbing_wall",
+          "kids_cinema",
+          "mini_disco",
+          "carnival_party",
+          "balloon_party"
+        ]
+      },
+      "teen_zone": {
+        "available": true,
+        "name": "Game Room",
+        "age_from": 10,
+        "age_to": 18,
+        "hours": "13:00-21:00",
+        "features": [
+          "playstation5",
+          "nintendo",
+          "playwall",
+          "billiards",
+          "foosball",
+          "table_tennis",
+          "darts"
+        ]
+      }
+    },
+    "bikes": {
+      "rental_available": true,
+      "types": [
+        "city",
+        "mtb",
+        "electric"
+      ],
+      "bike_room": true,
+      "bike_wash": true,
+      "e_bike_charging": true,
+      "child_seats_free": true
+    },
+    "ev_charging": {
+      "available": true,
+      "stations_count": 2,
+      "paid": true
+    },
+    "parking": {
+      "available": true,
+      "type": "paid",
+      "price_per_day_eur": 3,
+      "notes": {
+        "en": "Parking space cannot be reserved in advance. It is assigned based on availability upon arrival.",
+        "hr": "Rezervacija parkirnog mjesta unaprijed nije mogu\u0107a. Parkirno mjesto dodjeljuje se ovisno o raspolo\u017eivosti pri dolasku.",
+        "de": "Eine Reservierung des Parkplatzes im Voraus ist nicht m\u00f6glich. Die Zuteilung erfolgt je nach Verf\u00fcgbarkeit bei Ankunft.",
+        "it": "La prenotazione del parcheggio anticipata non \u00e8 possibile. Il posto viene assegnato in base alla disponibilit\u00e0 al momento dell\u2019arrivo.",
+        "sl": "Rezervacija parkirnega mesta vnaprej ni mo\u017ena. Parkirno mesto se dodeli glede na razpolo\u017eljivost ob prihodu."
+      }
+    },
+    "garage": {
+      "type": "free",
+      "price_per_day_eur": null,
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    }
+  },
+  "activity_programs": [
+    {
+      "id": "",
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    }
+  ],
+  "pets": {
+    "allowed": true,
+    "max_per_unit": 1,
+    "price": {
+      "from": 25,
+      "to": 25,
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    "advance_notice_required": true,
+    "welcome_kit": [
+      "premium_bed",
+      "water_bowl",
+      "welcome_cookie",
+      "toy",
+      "towel",
+      "collar_tag"
+    ],
+    "allowed_areas": [
+      "restaurant_terrace",
+      "alacarte_terrace",
+      "cafe_terraces"
+    ],
+    "restricted_areas": [
+      "indoor_restaurants",
+      "pools",
+      "wellness",
+      "spa"
+    ],
+    "dog_beach_nearby": true,
+    "guide_dogs_free": true
+  },
+  "services": {
+    "concierge": true,
+    "laundry": true,
+    "ironing": true,
+    "hairdresser": true,
+    "souvenir_shop": true,
+    "fax_copy": true,
+    "towel_service": true,
+    "external_services": [
+      {
+        "service": "Transportation",
+        "paid": true,
+        "reservation_required": true,
+        "contact": {
+          "phone": "+123456789",
+          "email": "email@email.com"
+        }
+      }
+    ]
+  },
+  "accessibility": {
+    "wheelchair_accessible_common_areas": true,
+    "elevator": true,
+    "accessible_restaurant": true,
+    "recommended_room_type": "",
+    "beach_wheelchair_path": true,
+    "notes": {
+      "en": "",
+      "hr": "",
+      "de": "",
+      "it": "",
+      "sl": ""
+    }
+  },
+  "nearby": {
+    "medical": [
+      {
+        "type": "doctor",
+        "name": "Dr. Grguri\u0107",
+        "address": "Tere 4, Hotel Laguna, 52466 Novigrad",
+        "phone": "+385 52 757 119",
+        "distance_km": 0.5
+      },
+      {
+        "type": "clinic",
+        "name": "Ambulanta Novigrad",
+        "address": "Ri\u017eanskog placita 2, Novigrad",
+        "phone": "+385 52 417 339",
+        "distance_km": 0.5
+      }
+    ],
+    "transport": [
+      {
+        "type": "tourist_train",
+        "description": {
+          "hr": "Vozi od hotela do centra Novigrada",
+          "en": "Runs from hotel to Novigrad center",
+          "de": "F\u00e4hrt vom Hotel ins Zentrum von Novigrad",
+          "it": "Collega l\u2019hotel al centro di Novigrad",
+          "sl": "Vozi od hotela do sredi\u0161\u010da Novigrada"
+        },
+        "external_provider": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "type": "info",
+      "url": "https:\/\/www.aminess.com\/hr\/smjestaj\/hoteli-i-resorti\/novigrad\/aminess-maestral-hotel\/",
+      "label": {
+        "en": "Website",
+        "hr": "Website",
+        "de": "Website",
+        "it": "Website",
+        "sl": "Website"
+      }
+    },
+    {
+      "type": "info",
+      "url": "https:\/\/www.aminess.com\/en\/rooms\/?accommodation_id=254",
+      "label": {
+        "en": "Booking",
+        "hr": "Booking",
+        "de": "Booking",
+        "it": "Booking",
+        "sl": "Booking"
+      }
+    },
+    {
+      "type": "pricelist",
+      "url": "https:\/\/flare.shape404.agency\/aminess\/documents\/a1bcda0dc238afe16b4653d8a60835fb\/Sport_kucica_skupno_2026_210x297mm.pdf",
+      "label": {
+        "en": "Sportpricelist",
+        "hr": "Sportpricelist",
+        "de": "Sportpricelist",
+        "it": "Sportpricelist",
+        "sl": "Sportpricelist"
+      }
+    },
+    {
+      "type": "info",
+      "url": "https:\/\/discover.aminess.com\/hr\/aminess-maestral-hotel\/wellness",
+      "label": {
+        "en": "Wellness",
+        "hr": "Wellness",
+        "de": "Wellness",
+        "it": "Wellness",
+        "sl": "Wellness"
+      }
+    },
+    {
+      "type": "info",
+      "url": "https:\/\/discover.aminess.com\/hr\/aminess-maestral-hotel\/weekly-activities",
+      "label": {
+        "en": "Weeklyactivities",
+        "hr": "Weeklyactivities",
+        "de": "Weeklyactivities",
+        "it": "Weeklyactivities",
+        "sl": "Weeklyactivities"
+      }
+    }
+  ]
+}

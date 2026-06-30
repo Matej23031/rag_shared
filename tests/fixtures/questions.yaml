@@ -1,0 +1,28 @@
+questions:
+  - id: accessibility_beach
+    query: "Which Aminess options have accessible beach or wheelchair-friendly sea access?"
+    expected_topics:
+      - accessibility
+      - beach
+  - id: vegan_gluten_free
+    query: "Where can a guest find vegan or gluten-free dining options?"
+    expected_topics:
+      - vegan
+      - gluten free
+      - dining
+  - id: family_accommodation
+    query: "Which accommodation is suitable for a family with children?"
+    expected_topics:
+      - family
+      - children
+      - occupancy
+  - id: pet_friendly
+    query: "Are there pet-friendly accommodation or dining options?"
+    expected_topics:
+      - pets
+      - dogs
+  - id: checkin_opening_hours
+    query: "What are the check-in times and restaurant opening hours?"
+    expected_topics:
+      - check in
+      - opening hours

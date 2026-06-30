@@ -1,0 +1,118 @@
+{
+  "venue": {
+    "id": "istra_novigrad_laguna_half_8_restaurant",
+    "name": "Half 8 Restaurant - Maradiso Laguna hotel by Aminess",
+    "type": "restaurant_alacarte",
+    "cuisine": "Steakhouse and grill cuisine",
+    "dress_code": "",
+    "pets_allowed_terrace": true,
+    "description": {
+      "en": "Rich \u00e0 la carte offer of aged steaks and burgers",
+      "hr": "Bogata \u00e0 la carte ponuda odle\u017eanih steakova i burgera.",
+      "de": "Reichhaltiges \u00c0-la-carte-Angebot an Dry-Aged-Steaks und Burgern.",
+      "it": "Ricca offerta \u00e0 la carte di steak frollati e burger.",
+      "sl": "Bogata \u00e0 la carte ponudba zorjenih steakov in burgerjev."
+    },
+    "location": {
+      "city": "Novigrad",
+      "region": "Istra",
+      "country": "Croatia",
+      "address": "Porporela ul. 8",
+      "coordinates": {
+        "lat": 45.315135,
+        "lng": 13.575556
+      },
+      "distance_to_center_m": 1000,
+      "distance_to_beach_m": 100
+    },
+    "open_period": "seasonal"
+  },
+  "operations": {
+    "contact": {
+      "email": "laguna@aminess.com",
+      "phone": "+385 (0)52 858 660",
+      "whatsapp": ""
+    },
+    "payment_methods": [
+      "visa",
+      "mastercard",
+      "diners",
+      "cash",
+      "maestro"
+    ]
+  },
+  "hours": [
+    {
+      "season": {
+        "name": {
+          "en": "Spring\u2013Autumn season",
+          "hr": "Proljetno-jesenska sezona",
+          "de": "Fr\u00fchling\u2013Herbst Saison",
+          "it": "Stagione primavera-autunno",
+          "sl": "Pomladno-jesenska sezona"
+        },
+        "from": "2026-03-01",
+        "to": "2026-10-31",
+        "days": {
+          "monday": true,
+          "tuesday": true,
+          "wednesday": true,
+          "thursday": true,
+          "friday": true,
+          "saturday": true,
+          "sunday": true
+        },
+        "time_blocks": [
+          {
+            "label": {
+              "en": "Lunch & Dinner",
+              "hr": "Ru\u010dak i ve\u010dera",
+              "de": "Mittag- und Abendessen",
+              "it": "Pranzo e cena",
+              "sl": "Kosilo in ve\u010derja"
+            },
+            "open": "12:00",
+            "close": "22:00",
+            "kitchen_close": "22:00"
+          }
+        ],
+        "notes": {
+          "en": "Closed during the winter season.",
+          "hr": "Zatvoreno tijekom zime.",
+          "de": "Im Winter geschlossen.",
+          "it": "Chiuso durante l&#39;inverno.",
+          "sl": "Zaprto v zimski sezoni."
+        }
+      }
+    }
+  ],
+  "dietary": {
+    "vegetarian": true,
+    "vegan": true,
+    "gluten_free": true,
+    "lactose_free": true,
+    "advance_notice_required": true
+  },
+  "accessibility": {
+    "notes": {
+      "en": "",
+      "hr": "",
+      "de": "",
+      "it": "",
+      "sl": ""
+    }
+  },
+  "links": [
+    {
+      "type": "pricelist",
+      "url": "https:\/\/qr.master-fb.com\/X17KXBLA",
+      "label": {
+        "en": "Menu",
+        "hr": "Menu",
+        "de": "Menu",
+        "it": "Menu",
+        "sl": "Menu"
+      }
+    }
+  ]
+}

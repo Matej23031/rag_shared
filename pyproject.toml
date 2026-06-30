@@ -1,0 +1,46 @@
+[project]
+name = "stayquery"
+version = "0.1.0"
+description = "MVP hybrid SQL and vector RAG evaluator for Aminess-style hospitality data."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "alembic>=1.14.0",
+  "fastapi>=0.115.0",
+  "httpx>=0.28.0",
+  "jsonschema>=4.23.0",
+  "openai>=1.59.0",
+  "psycopg[binary]>=3.2.3",
+  "pydantic>=2.10.0",
+  "pydantic-settings>=2.7.0",
+  "pyyaml>=6.0.2",
+  "qdrant-client>=1.12.1",
+  "rich>=13.9.0",
+  "sqlalchemy>=2.0.36",
+  "typer>=0.15.0",
+  "uvicorn[standard]>=0.34.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+  "pytest-cov>=6.0.0",
+]
+
+[project.scripts]
+stayquery = "stayquery.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

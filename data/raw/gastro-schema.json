@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aminess Gastro Schema for LLM Agent",
+  "description": "Optimized structure for AI assistant answering gastro-related questions. A gastro venue is a standalone entity. Which hotels direct guests to it is defined on the accommodation document via gastro_venue_ids.",
+
+  "type": "object",
+  "properties": {
+
+    "venue": {
+      "type": "object",
+      "description": "Core gastro venue identification. Uses its own ID — not tied to a single hotel.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z]+_[a-z]+_[a-z0-9]+$",
+          "description": "Location-qualified gastro venue ID: {region}_{city}_{venue_slug}",
+          "example": "istra_novigrad_oliveto",
+          "formatting": [
+            "strtolower",
+            "replace:' ':'_'",
+            "normalize"
+          ],
+          "format_on": ["input", "change"],
+          "required": true
+        },
+        "name": { "type": "string", "example": "Oliveto Restaurant" },
+        "type": {
+          "type": "string",
+          "enum": ["restaurant_board", "restaurant_alacarte", "restaurant_board_and_alacarte", "bar", "beach_bar", "cafe"]
+        },
+        "cuisine": { "type": "string", "example": "Mediterranean" },
+        "dress_code": { "type": "string", "example": "smart casual" },
+        "pets_allowed_terrace": { "type": "boolean" },
+        "description": {
+          "type": "object",
+          "description": "Localized text with language codes as keys",
+          "properties": {
+            "en": { "type": "string", "description": "English" },
+            "hr": { "type": "string", "description": "Croatian" },
+            "de": { "type": "string", "description": "German" },
+            "it": { "type": "string", "description": "Italian" },
+            "sl": { "type": "string", "description": "Slovenian" }
+          }
+        },
+        "location": {
+          "type": "object",
+          "properties": {
+            "city": { "type": "string", "example": "Novigrad" },
+            "region": { "type": "string", "enum": ["Istra", "Kvarner", "Dalmacija", "Centralna Hrvatska"] },
+            "country": { "type": "string", "default": "Croatia" },
+            "address": { "type": "string" },
+            "coordinates": {
+              "type": "object",
+              "properties": {
+                "lat": { "type": "number" },
+                "lng": { "type": "number" }
+              }
+            },
+            "distance_to_center_m": { "type": "integer", "example": 800 },
+            "distance_to_beach_m": { "type": "integer", "example": 100 }
+          }
+        },
+        "open_period": {
+          "type": "string",
+          "enum": ["year_round", "seasonal"],
+          "example": "seasonal"
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "example": ["family", "sea_view", "terrace", "live_music"]
+        }
+      }
+    },
+
+    "operations": {
+      "type": "object",
+      "description": "Contact and payment information",
+      "properties": {
+        "contact": {
+          "type": "object",
+          "properties": {
+            "email": { "type": "string" },
+            "phone": { "type": "string" },
+            "whatsapp": { "type": "string" }
+          }
+        },
+        "payment_methods": {
+          "type": "array",
+          "items": { "type": "string" },
+          "example": ["visa", "mastercard", "maestro", "diners", "cash"]
+        }
+      }
+    },
+
+    "hours": {
+      "type": "array",
+      "description": "Seasonal opening hours. Each item covers one named season with its own schedule.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "season": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "object",
+                "properties": {
+                  "en": { "type": "string", "description": "English" },
+                  "hr": { "type": "string", "description": "Croatian" },
+                  "de": { "type": "string", "description": "German" },
+                  "it": { "type": "string", "description": "Italian" },
+                  "sl": { "type": "string", "description": "Slovenian" }
+                },
+                "description": "Season label shown to guests"
+              },
+              "from": {
+                "type": "string",
+                "description": "Season start date (YYYY-MM-DD)",
+                "example": "2026-06-01"
+              },
+              "to": {
+                "type": "string",
+                "description": "Season end date (YYYY-MM-DD)",
+                "example": "2026-09-30"
+              },
+              "days": {
+                "type": "object",
+                "description": "Days of week this schedule applies",
+                "properties": {
+                  "monday":    { "type": "boolean" },
+                  "tuesday":   { "type": "boolean" },
+                  "wednesday": { "type": "boolean" },
+                  "thursday":  { "type": "boolean" },
+                  "friday":    { "type": "boolean" },
+                  "saturday":  { "type": "boolean" },
+                  "sunday":    { "type": "boolean" }
+                }
+              },
+              "time_blocks": {
+                "type": "array",
+                "description": "Named time windows within the day (e.g. lunch, dinner)",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "label": {
+                      "type": "object",
+                      "description": "Localized text with language codes as keys",
+                      "properties": {
+                        "en": { "type": "string", "description": "English" },
+                        "hr": { "type": "string", "description": "Croatian" },
+                        "de": { "type": "string", "description": "German" },
+                        "it": { "type": "string", "description": "Italian" },
+                        "sl": { "type": "string", "description": "Slovenian" }
+                      }
+                    },
+                    "open":          { "type": "string", "example": "18:00" },
+                    "close":         { "type": "string", "example": "23:00" },
+                    "kitchen_close": { "type": "string", "example": "22:00" }
+                  }
+                }
+              },
+              "notes": {
+                "type": "object",
+                "description": "Localized text with language codes as keys",
+                "properties": {
+                  "en": { "type": "string", "description": "English" },
+                  "hr": { "type": "string", "description": "Croatian" },
+                  "de": { "type": "string", "description": "German" },
+                  "it": { "type": "string", "description": "Italian" },
+                  "sl": { "type": "string", "description": "Slovenian" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "dietary": {
+      "type": "object",
+      "description": "Dietary accommodations available at this venue",
+      "properties": {
+        "vegetarian":              { "type": "boolean" },
+        "vegan":                   { "type": "boolean" },
+        "gluten_free":             { "type": "boolean", "description": "May require advance notice" },
+        "lactose_free":            { "type": "boolean", "description": "May require advance notice" },
+        "baby_food_available":     { "type": "boolean" },
+        "advance_notice_required": { "type": "boolean" }
+      }
+    },
+
+    "services": {
+      "type": "object",
+      "description": "Additional services offered by this venue",
+      "properties": {
+        "address_delivery": { "type": "boolean" },
+        "room_delivery":    { "type": "boolean" }
+      }
+    },
+
+    "accessibility": {
+      "type": "object",
+      "description": "Venue-level accessibility (entrance and interior only — hotel-wide accessibility lives on the accommodation document)",
+      "properties": {
+        "wheelchair_accessible_entrance": { "type": "boolean" },
+        "elevator_access":                { "type": "boolean" },
+        "notes": {
+          "type": "object",
+          "description": "Localized text with language codes as keys",
+          "properties": {
+            "en": { "type": "string", "description": "English" },
+            "hr": { "type": "string", "description": "Croatian" },
+            "de": { "type": "string", "description": "German" },
+            "it": { "type": "string", "description": "Italian" },
+            "sl": { "type": "string", "description": "Slovenian" }
+          }
+        }
+      }
+    },
+
+    "links": {
+      "type": "array",
+      "description": "Official links — always use these instead of hardcoded info",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type":  {
+            "type": "string",
+            "enum": ["info", "pricelist", "other"],
+            "description": "Use 'other' for booking pages, external/third-party sites, menus, etc."
+          },
+          "url":   { "type": "string", "format": "uri" },
+          "label": {
+            "type": "object",
+            "properties": {
+              "en": { "type": "string", "description": "English" },
+              "hr": { "type": "string", "description": "Croatian" },
+              "de": { "type": "string", "description": "German" },
+              "it": { "type": "string", "description": "Italian" },
+              "sl": { "type": "string", "description": "Slovenian" }
+            },
+            "description": "Optional display label for the link" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "venue": {
+    "id": "istra_novigrad_laguna_lobby_bar",
+    "name": "Laguna Lobby Bar",
+    "type": "bar",
+    "cuisine": "Drinks, coffee, and desserts",
+    "dress_code": "casual",
+    "pets_allowed_terrace": true,
+    "description": {
+      "hr": "Lobby bar at Laguna Maradiso Hotel by Aminess for drinks, coffee, cocktails, and desserts.",
+      "en": "Lobby bar at Laguna Maradiso Hotel by Aminess for drinks, coffee, cocktails, and desserts.",
+      "de": "Lobby bar at Laguna Maradiso Hotel by Aminess for drinks, coffee, cocktails, and desserts.",
+      "it": "Lobby bar at Laguna Maradiso Hotel by Aminess for drinks, coffee, cocktails, and desserts.",
+      "sl": "Lobby bar at Laguna Maradiso Hotel by Aminess for drinks, coffee, cocktails, and desserts."
+    },
+    "location": {
+      "city": "Novigrad",
+      "region": "Istra",
+      "country": "Croatia",
+      "address": "Terre 2",
+      "distance_to_center_m": 900,
+      "distance_to_beach_m": 80
+    },
+    "open_period": "seasonal",
+    "tags": [
+      "terrace",
+      "drinks",
+      "snacks"
+    ]
+  },
+  "operations": {
+    "contact": {
+      "email": "reservations@aminess.com",
+      "phone": "+385 52 858 600",
+      "whatsapp": ""
+    },
+    "payment_methods": [
+      "visa",
+      "mastercard",
+      "maestro",
+      "diners",
+      "cash"
+    ]
+  },
+  "hours": [
+    {
+      "season": {
+        "name": {
+          "hr": "Glavna sezona",
+          "en": "Main season",
+          "de": "Main season",
+          "it": "Main season",
+          "sl": "Main season"
+        },
+        "from": "2026-05-01",
+        "to": "2026-10-15",
+        "days": {
+          "monday": true,
+          "tuesday": true,
+          "wednesday": true,
+          "thursday": true,
+          "friday": true,
+          "saturday": true,
+          "sunday": true
+        },
+        "time_blocks": [
+          {
+            "label": {
+              "hr": "Cijeli dan",
+              "en": "All day",
+              "de": "All day",
+              "it": "All day",
+              "sl": "All day"
+            },
+            "open": "10:00",
+            "close": "23:00",
+            "kitchen_close": "21:30"
+          }
+        ],
+        "notes": {
+          "hr": "Seasonal opening hours may change by occupancy and weather.",
+          "en": "Seasonal opening hours may change by occupancy and weather.",
+          "de": "Seasonal opening hours may change by occupancy and weather.",
+          "it": "Seasonal opening hours may change by occupancy and weather.",
+          "sl": "Seasonal opening hours may change by occupancy and weather."
+        }
+      }
+    }
+  ],
+  "dietary": {
+    "vegetarian": true,
+    "vegan": false,
+    "gluten_free": false,
+    "lactose_free": false,
+    "baby_food_available": false,
+    "advance_notice_required": false
+  },
+  "services": {
+    "address_delivery": false,
+    "room_delivery": false
+  },
+  "accessibility": {
+    "wheelchair_accessible_entrance": true,
+    "elevator_access": false,
+    "notes": {
+      "hr": "Terrace access is generally the easiest route for guests with reduced mobility.",
+      "en": "Terrace access is generally the easiest route for guests with reduced mobility.",
+      "de": "Terrace access is generally the easiest route for guests with reduced mobility.",
+      "it": "Terrace access is generally the easiest route for guests with reduced mobility.",
+      "sl": "Terrace access is generally the easiest route for guests with reduced mobility."
+    }
+  },
+  "links": [
+    {
+      "type": "info",
+      "url": "https://www.aminess.com/hr/smjestaj/hoteli-i-resorti/novigrad/aminess-laguna-hotel/",
+      "label": {
+        "hr": "Official Aminess page",
+        "en": "Official Aminess page",
+        "de": "Official Aminess page",
+        "it": "Official Aminess page",
+        "sl": "Official Aminess page"
+      }
+    }
+  ]
+}

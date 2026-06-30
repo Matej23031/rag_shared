@@ -1,0 +1,874 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aminess Accommodation Schema for LLM Agent",
+  "description": "Optimized structure for AI assistant answering hotel-related questions",
+
+  "type": "object",
+  "properties": {
+
+    "property": {
+      "type": "object",
+      "description": "Core property identification",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z]+_[a-z]+_[a-z0-9]+$",
+          "description": "Location-qualified ID: {region}_{city}_{property}",
+          "example": "istra_novigrad_maestral",
+          "formatting": ["strtolower", "replace:' ':'_'", "normalize"],
+          "format_on": ["input", "change"],
+          "required": true
+        },
+        "name": { "type": "string" },
+        "type": {
+          "type": "string",
+          "description": "High-level property type. 'residence' = serviced apartments / aparthotel-style property without traditional hotel services.",
+          "oneOf": [
+            { "const": "hotel", "description": "Traditional hotel with serviced rooms and reception." },
+            { "const": "resort", "description": "Multi-building hotel complex with extensive on-site facilities (pools, restaurants, sports)." },
+            { "const": "camp", "description": "Camping property with pitches; may also include mobile homes." },
+            { "const": "villa", "description": "Standalone villa or villa cluster." },
+            { "const": "residence", "description": "TODO confirm: Aparthotel / serviced-apartment property with limited hotel services." }
+          ]
+        },
+        "category": {
+          "type": "string",
+          "description": "Marketing category — primary guest segment the property targets.",
+          "enum": ["family", "wellness", "sport", "adults_only", "luxury"]
+        },
+        "stars": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "location": {
+          "type": "object",
+          "properties": {
+            "city": { "type": "string", "example": "Novigrad" },
+            "region": { "type": "string", "enum": ["Istra", "Kvarner", "Dalmacija", "Centralna Hrvatska"] },
+            "country": { "type": "string", "default": "Croatia" },
+            "address": { "type": "string" },
+            "coordinates": {
+              "type": "object",
+              "properties": {
+                "lat": { "type": "number" },
+                "lng": { "type": "number" }
+              }
+            },
+            "distance_to_center_m": { "type": "integer", "example": 800 },
+            "distance_to_beach_m": { "type": "integer", "example": 100 }
+          }
+        },
+        "open_period": {
+          "type": "string",
+          "description": "Operating period.",
+          "oneOf": [
+            { "const": "year_round", "description": "Open all year." },
+            { "const": "seasonal", "description": "Open during a defined season; see season_period for exact dates." }
+          ],
+          "example": "year_round"
+        },
+        "season_period": {
+          "type": "object",
+          "description": "Active season window. Operators update from/to each year.",
+          "properties": {
+            "from": { "type": "string", "format": "date" },
+            "to": { "type": "string", "format": "date" }
+          }
+        },
+        "tags": {
+          "type": "array",
+          "items": { "type": "string" },
+          "example": ["family", "wellness", "sport", "pet_friendly", "ev_charging"]
+        }
+      }
+    },
+
+    "operations": {
+      "type": "object",
+      "description": "Operational hours and policies. reception_hours, check_in and check_out are plain strings (e.g. '24/7', '15:00').",
+      "properties": {
+        "reception_hours": { "type": "string", "example": "24/7" },
+        "check_in": { "type": "string", "example": "15:00" },
+        "check_out": { "type": "string", "example": "10:00" },
+        "contact": {
+          "type": "object",
+          "properties": {
+            "email": { "type": "string" },
+            "phone": { "type": "string" },
+            "whatsapp": { "type": "string" }
+          }
+        },
+        "payment_methods": {
+          "type": "array",
+          "items": { "type": "string" },
+          "example": ["visa", "mastercard", "maestro", "diners"]
+        }
+      }
+    },
+
+    "units": {
+      "type": "array",
+      "description": "Accommodation units (hotel rooms, apartments, holiday homes, villas, mobile homes)",
+      "items": {
+        "type": "object",
+        "properties": {
+
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+_[a-z]+_[a-z0-9]+:(room|unit):[a-z0-9_]+$",
+            "description": "Location-qualified ID: {region}_{city}_{property}:unit:{unit_slug}. Slug should reflect unit_category (e.g. 'apartment_a1', 'villa_seafront', 'standard_double')."
+          },
+
+          "unit_category": {
+            "type": "string",
+            "description": "Structural type of the unit. Distinguishes serviced hotel rooms from self-catering accommodations. Pair with `type` (which describes bedding/layout within the category).",
+            "oneOf": [
+              { "const": "hotel_room", "description": "Standard serviced hotel room — reception/housekeeping included." },
+              { "const": "apartment", "description": "Self-catering apartment with its own kitchen/kitchenette and living area." },
+              { "const": "villa", "description": "Standalone self-catering villa, typically multi-bedroom." },
+              { "const": "mobile_home", "description": "Pre-fabricated mobile home unit (camp / glamping context)." }
+            ]
+          },
+
+          "name": {
+            "type": "object",
+            "properties": {
+              "hr": { "type": "string" },
+              "en": { "type": "string" },
+              "de": { "type": "string" },
+              "it": { "type": "string" },
+              "sl": { "type": "string" }
+            }
+          },
+
+          "type": {
+            "type": "string",
+            "description": "Bedding / layout configuration within the unit_category. For self-catering categories (apartment, villa, mobile_home) the value typically duplicates unit_category — that overlap is intentional.",
+            "oneOf": [
+              { "const": "single", "description": "Single occupancy room with one single bed." },
+              { "const": "double", "description": "Standard double room (one double or two twins)." },
+              { "const": "suite", "description": "Suite with separate living area." },
+              { "const": "junior_suite", "description": "Suite-style room with a partially separated living area (no full second room)." },
+              { "const": "family", "description": "Family room sized for 3-5 guests, often with a sofa bed or additional sleeping space." },
+              { "const": "apartment", "description": "Self-catering apartment layout." },
+              { "const": "villa", "description": "Villa layout." },
+              { "const": "mobile_home", "description": "Mobile home layout." }
+            ]
+          },
+
+          "size_m2": {
+            "type": "object",
+            "description": "Floor area in square metres. For unit types with a single fixed size, set min == max.",
+            "properties": {
+              "min": { "type": "number" },
+              "max": { "type": "number" }
+            }
+          },
+
+          "occupancy": {
+            "type": "object",
+            "description": "Defines occupancy constraints and recommended capacity for a unit. Used for validating guest combinations and filtering availability.",
+            "properties": {
+              "min_total": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Minimum total number of guests allowed in the unit. Typically 1, but can be 0 for flexible configurations.",
+                "example": 1
+              },
+              "max_total": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "Maximum total number of guests allowed in the unit. This is the primary hard constraint for capacity validation.",
+                "example": 3
+              },
+              "min_adults": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Minimum number of adults required. Commonly 1, especially when children cannot stay alone.",
+                "example": 1
+              },
+              "max_adults": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Maximum number of adults allowed in the unit. Must not exceed max_total.",
+                "example": 3
+              },
+              "min_children": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Minimum number of children allowed. Usually 0 unless the unit is specifically designed for children.",
+                "example": 0
+              },
+              "max_children": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Maximum number of children allowed. Must not exceed max_total.",
+                "example": 2
+              },
+              "standard_total": {
+                "type": "integer",
+                "minimum": 0,
+                "description": "Recommended or standard number of guests for optimal comfort (e.g. number of standard beds). This is not a hard constraint and should not be used for validation.",
+                "example": 2
+              }
+            },
+            "required": ["max_total"],
+            "additionalProperties": false
+          },
+
+          "layout": {
+            "type": "object",
+            "description": "High-level spatial structure for non-hotel units (apartments, villas, mobile homes). Hotel rooms typically omit this object.",
+            "properties": {
+              "bedrooms": {
+                "type": "object",
+                "properties": {
+                  "from": { "type": "number" },
+                  "to": { "type": "number" }
+                }
+              },
+              "bathrooms": {
+                "type": "object",
+                "properties": {
+                  "from": { "type": "number" },
+                  "to": { "type": "number" }
+                }
+              },
+              "toilets": {
+                "type": "object",
+                "properties": {
+                  "from": { "type": "number" },
+                  "to": { "type": "number" }
+                }
+              },
+              "living_area": {
+                "type": "string",
+                "description": "Living-room and kitchen configuration.",
+                "oneOf": [
+                  { "const": "none", "description": "No separate living area; sleeping space only." },
+                  { "const": "living_room_only", "description": "Has a living room but no kitchen facilities." },
+                  { "const": "living_room_kitchen", "description": "Open-plan living room combined with a full kitchen." },
+                  { "const": "living_room_kitchenette", "description": "Open-plan living room with a kitchenette (compact, basic cooking facilities — typically hob and small fridge)." },
+                  { "const": "living_room_separate_kitchen", "description": "Living room and kitchen are physically separate rooms." }
+                ]
+              }
+            }
+          },
+
+          "bed_distribution": {
+            "type": "array",
+            "description": "Optional per-room bed mapping",
+            "items": {
+              "type": "object",
+              "properties": {
+                "room": {
+                  "type": "string",
+                  "description": "Optional label e.g. bedroom_1"
+                },
+                "beds": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "description": "Bed type.",
+                        "oneOf": [
+                          { "const": "double", "description": "One double bed (one mattress for two people)." },
+                          { "const": "twin", "description": "Two single beds, can typically be joined into a double." },
+                          { "const": "double_or_twin", "description": "Double or twin option." },
+                          { "const": "single", "description": "Single bed for one person." },
+                          { "const": "sofa_bed", "description": "Convertible sofa that doubles as a bed; counts toward sleeping capacity but reduces living space when in use." },
+                          { "const": "bunk_bed", "description": "Stacked double bunk; quantity reflects the number of sleeping positions, not the number of frames." },
+                          { "const": "baby_cot", "description": "Baby cot." }
+                        ]
+                      },
+                      "quantity": { "type": "integer" },
+                      "is_extra_bed": {
+                        "type": "boolean",
+                        "description": "True if the bed is an extra/rollaway bed brought in on request rather than a standard part of the unit."
+                      },
+                      "bed_size": {
+                        "type": "object",
+                        "properties": {
+                          "width": {
+                            "type": "string"
+                          },
+                          "length": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "notes": {
+                        "type": "object",
+                        "description": "Localized text with language codes as keys",
+                        "properties": {
+                          "en": { "type": "string", "description": "English" },
+                          "hr": { "type": "string", "description": "Croatian" },
+                          "de": { "type": "string", "description": "German" },
+                          "it": { "type": "string", "description": "Italian" },
+                          "sl": { "type": "string", "description": "Slovenian" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+
+          "view": {
+            "type": "string",
+            "description": "Primary view from the unit. Note the distinction between 'sea', 'partial_sea' and 'sea_side' — they are NOT synonyms. Always use the most accurate of the three.",
+            "oneOf": [
+              { "const": "sea", "description": "Sea is directly and unobstructed visible from the unit." },
+              { "const": "partial_sea", "description": "Sea is visible but partially obstructed (e.g. trees, neighbouring building, balcony angle)." },
+              { "const": "sea_side", "description": "Unit faces the sea direction but the view may be fully obstructed by adjacent structures — sea is not actually visible from the unit." },
+              { "const": "park", "description": "Looks out onto landscaped park or natural greenery." },
+              { "const": "pool", "description": "Looks out onto an on-property pool." },
+              { "const": "garden", "description": "Looks out onto a garden (landscaped, smaller than 'park')." },
+              { "const": "city", "description": "Looks out onto urban surroundings." },
+              { "const": "parking", "description": "Looks out onto a parking area." },
+              { "const": "lobby", "description": "Faces the interior lobby/atrium rather than outside." }
+            ]
+          },
+
+          "has_balcony": { "type": "boolean" },
+
+          "features": {
+            "type": "array",
+            "items": { "type": "string" },
+            "description": "In-unit amenities (e.g. air_conditioning, wifi, tv, minibar, safe, hairdryer, bathrobe, slippers)."
+          },
+
+          "accessibility": {
+            "type": "object",
+            "properties": {
+              "wheelchair_accessible": {
+                "type": "string",
+                "description": "Wheelchair accessibility for the unit type. The four values express both *coverage* (no / all / limited) and *bookability* (can the guest reserve an accessible unit in advance, or is it only allocated at check-in).",
+                "oneOf": [
+                  { "const": "no_units", "description": "No wheelchair-accessible units of this type at this property." },
+                  { "const": "all_units", "description": "Every unit of this type is wheelchair-accessible." },
+                  {
+                    "const": "limited_number_of_units_possible_reservation",
+                    "description": "TODO confirm: A limited number of accessible units exist; the guest can pre-book a specific accessible unit and the property guarantees it at check-in."
+                  },
+                  {
+                    "const": "limited_number_of_units_subject_to_availability",
+                    "description": "TODO confirm: A limited number of accessible units exist but cannot be reserved in advance — they are allocated at check-in subject to availability."
+                  }
+                ]
+              },
+              "door_width_cm": { "type": "integer" },
+              "recommended_for_mobility_issues": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+
+    "gastro_venues": {
+      "type": "array",
+      "description": "Gastro venues serving this property, each with its access rules for hotel guests. Full venue data (hours, menu, dietary) lives in the standalone gastro document.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+(_[a-z0-9]+){2,}$",
+            "description": "Gastro venue ID — references a standalone gastro document"
+          },
+          "notes": {
+            "type": "object",
+            "description": "Localized text with language codes as keys",
+            "properties": {
+              "en": { "type": "string", "description": "English" },
+              "hr": { "type": "string", "description": "Croatian" },
+              "de": { "type": "string", "description": "German" },
+              "it": { "type": "string", "description": "Italian" },
+              "sl": { "type": "string", "description": "Slovenian" }
+            }
+          }
+        }
+      },
+      "example": [
+        { "id": "istra_novigrad_oliveto" },
+        { "id": "istra_novigrad_gusto_bar" }
+      ]
+    },
+
+    "facilities": {
+      "type": "object",
+      "description": "Property facilities grouped by category",
+      "properties": {
+
+        "pools": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "type": {
+                "type": "string",
+                "description": "Pool location.",
+                "oneOf": [
+                  { "const": "outdoor", "description": "Outdoor pool (open-air)." },
+                  { "const": "indoor", "description": "Indoor pool (under roof)." }
+                ]
+              },
+              "water_type": {
+                "type": "string",
+                "description": "Water type.",
+                "oneOf": [
+                  { "const": "fresh", "description": "Fresh (chlorinated) water." },
+                  { "const": "sea", "description": "Sea water (unheated)." },
+                  { "const": "heated_sea", "description": "Sea water that is heated, typically extending the pool's usable season." }
+                ]
+              },
+              "heated": { "type": "boolean" },
+              "hours": { "type": "string" },
+              "length_m": { "type": "integer" },
+              "depth_m": { "type": "integer" },
+              "width_m": { "type": "integer" },
+              "square_meters": { "type": "integer" },
+              "for_children": { "type": "boolean" },
+              "loungers_included": { "type": "boolean" },
+              "showers": { "type": "boolean" },
+              "changing_rooms": { "type": "boolean" },
+              "pool_bar": { "type": "boolean" },
+              "accessibility_note": { "type": "string" },
+              "notes": {
+                "type": "object",
+                "description": "Localized text with language codes as keys",
+                "properties": {
+                  "en": { "type": "string", "description": "English" },
+                  "hr": { "type": "string", "description": "Croatian" },
+                  "de": { "type": "string", "description": "German" },
+                  "it": { "type": "string", "description": "Italian" },
+                  "sl": { "type": "string", "description": "Slovenian" }
+                }
+              }
+            }
+          }
+        },
+
+        "beach": {
+          "type": "object",
+          "properties": {
+            "pebble": { "type": "boolean" },
+            "sand": { "type": "boolean" },
+            "rocky": { "type": "boolean" },
+            "concrete": { "type": "boolean" },
+            "distance_m": { "type": "integer" },
+            "loungers": {
+              "type": "string",
+              "description": "Lounger availability for hotel guests on the beach.",
+              "oneOf": [
+                { "const": "free", "description": "Loungers provided free of charge." },
+                { "const": "paid", "description": "Loungers available at extra cost." },
+                { "const": "none", "description": "No loungers provided." }
+              ]
+            },
+            "lifeguard": { "type": "boolean" },
+            "showers": { "type": "boolean" },
+            "changing_rooms": { "type": "boolean" },
+            "beach_bar": { "type": "boolean" },
+            "water_sports": {
+              "type": "array",
+              "items": { "type": "string" },
+              "example": ["windsurfing", "kayak", "jet_ski", "parasailing"]
+            },
+            "pet_beach_nearby": { "type": "boolean" },
+            "wheelchair_path": { "type": "boolean" },
+            "wheelchair_sea_access": { "type": "boolean" }
+          }
+        },
+
+        "wellness": {
+          "type": "object",
+          "properties": {
+            "available": { "type": "boolean" },
+            "hours": { "type": "string" },
+            "contact": {
+              "type": "object",
+              "properties": {
+                "phone": { "type": "string" },
+                "email": { "type": "string" }
+              }
+            },
+            "reservation_required": { "type": "boolean" },
+            "features": {
+              "type": "array",
+              "items": { "type": "string" },
+              "example": ["finnish_sauna", "turkish_bath", "bio_sauna", "jacuzzi", "ice_fountain", "relaxation_area"]
+            },
+            "treatments": {
+              "type": "array",
+              "items": { "type": "string" },
+              "example": ["massage", "facial", "body_treatment", "manicure", "pedicure"]
+            },
+            "external_guests_allowed": { "type": "boolean" },
+            "notes": {
+              "type": "object",
+              "description": "Localized text with language codes as keys",
+              "properties": {
+                "en": { "type": "string", "description": "English" },
+                "hr": { "type": "string", "description": "Croatian" },
+                "de": { "type": "string", "description": "German" },
+                "it": { "type": "string", "description": "Italian" },
+                "sl": { "type": "string", "description": "Slovenian" }
+              }
+            }
+          }
+        },
+
+        "fitness": {
+          "type": "object",
+          "properties": {
+            "available": { "type": "boolean" },
+            "hours": { "type": "string" },
+            "equipment_brand": { "type": "string", "example": "Technogym" },
+            "equipment_count": { "type": "integer" },
+            "min_age": { "type": "integer" },
+            "parental_consent_under_16": { "type": "boolean" },
+            "notes": {
+              "type": "object",
+              "description": "Localized text with language codes as keys",
+              "properties": {
+                "en": { "type": "string", "description": "English" },
+                "hr": { "type": "string", "description": "Croatian" },
+                "de": { "type": "string", "description": "German" },
+                "it": { "type": "string", "description": "Italian" },
+                "sl": { "type": "string", "description": "Slovenian" }
+              }
+            }
+          }
+        },
+
+        "sports": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "activity": { "type": "string" },
+              "paid": { "type": "boolean" },
+              "reservation_required": { "type": "boolean" },
+              "quantity": { "type": "integer", "description": "e.g., 16 tennis courts" },
+              "hours": { "type": "string" }
+            }
+          }
+        },
+
+        "kids": {
+          "type": "object",
+          "properties": {
+            "kids_club": {
+              "type": "object",
+              "properties": {
+                "available": { "type": "boolean" },
+                "name": { "type": "string", "example": "Mirami Fun Factory" },
+                "age_from": { "type": "integer" },
+                "age_to": { "type": "integer" },
+                "hours": { "type": "string" },
+                "features": { "type": "array", "items": { "type": "string" } }
+              }
+            },
+            "teen_zone": {
+              "type": "object",
+              "properties": {
+                "available": { "type": "boolean" },
+                "name": { "type": "string", "example": "Game Room" },
+                "age_from": { "type": "integer" },
+                "age_to": { "type": "integer" },
+                "hours": { "type": "string" },
+                "features": { "type": "array", "items": { "type": "string" } }
+              }
+            },
+            "babysitting": { "type": "boolean" }
+          }
+        },
+
+        "bikes": {
+          "type": "object",
+          "properties": {
+            "rental_available": { "type": "boolean" },
+            "types": { "type": "array", "items": { "type": "string" }, "example": ["city", "mtb", "electric"] },
+            "bike_room": { "type": "boolean" },
+            "bike_wash": { "type": "boolean" },
+            "e_bike_charging": { "type": "boolean" },
+            "child_seats_free": { "type": "boolean" }
+          }
+        },
+
+        "ev_charging": {
+          "type": "object",
+          "properties": {
+            "available": { "type": "boolean" },
+            "stations_count": { "type": "integer" },
+            "paid": { "type": "boolean" }
+          }
+        },
+
+        "parking": {
+          "type": "object",
+          "properties": {
+            "available": { "type": "boolean" },
+            "type": {
+              "type": "string",
+              "description": "Parking arrangement and pricing model.",
+              "oneOf": [
+                { "const": "free", "description": "Free parking on-property." },
+                { "const": "paid", "description": "Paid parking on-property." },
+                { "const": "paid_external", "description": "TODO confirm: Paid parking provided via an external lot or third-party operator (not located on the hotel grounds). Likely a discounted/partner arrangement for guests." }
+              ]
+            },
+            "price_per_day_eur": { "type": "number" },
+            "notes": {
+              "type": "object",
+              "description": "Localized text with language codes as keys",
+              "properties": {
+                "en": { "type": "string", "description": "English" },
+                "hr": { "type": "string", "description": "Croatian" },
+                "de": { "type": "string", "description": "German" },
+                "it": { "type": "string", "description": "Italian" },
+                "sl": { "type": "string", "description": "Slovenian" }
+              }
+            }
+          }
+        },
+
+        "garage": {
+          "type": "object",
+          "properties": {
+            "available": { "type": "boolean" },
+            "type": {
+              "type": "string",
+              "description": "Garage arrangement and pricing model.",
+              "oneOf": [
+                { "const": "free", "description": "Free garage on-property." },
+                { "const": "paid", "description": "Paid garage on-property." },
+                { "const": "paid_external", "description": "TODO confirm: Paid garage provided via an external operator (not located on the hotel grounds)." }
+              ]
+            },
+            "price_per_day_eur": { "type": "number" },
+            "notes": {
+              "type": "object",
+              "description": "Localized text with language codes as keys",
+              "properties": {
+                "en": { "type": "string", "description": "English" },
+                "hr": { "type": "string", "description": "Croatian" },
+                "de": { "type": "string", "description": "German" },
+                "it": { "type": "string", "description": "Italian" },
+                "sl": { "type": "string", "description": "Slovenian" }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "activity_programs": {
+      "type": "array",
+      "description": "Activity and event programs available at this property. Full program data (schedule, activities, time slots) lives in the standalone events-activities document.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z]+(_[a-z0-9]+){2,}$",
+            "description": "Program ID — references a standalone events-activities document"
+          },
+          "notes": {
+            "type": "object",
+            "description": "Localized text with language codes as keys",
+            "properties": {
+              "en": { "type": "string", "description": "English" },
+              "hr": { "type": "string", "description": "Croatian" },
+              "de": { "type": "string", "description": "German" },
+              "it": { "type": "string", "description": "Italian" },
+              "sl": { "type": "string", "description": "Slovenian" }
+            }
+          }
+        }
+      },
+      "example": [
+        { "id": "istra_novigrad_maestral_summer_animation" }
+      ]
+    },
+
+    "pets": {
+      "type": "object",
+      "description": "Pet policy",
+      "properties": {
+        "allowed": { "type": "boolean" },
+        "max_per_unit": { "type": "integer" },
+        "price": {
+          "type": "object",
+          "description": "Pet prices",
+          "properties": {
+            "from": { "type": "integer" },
+            "to": { "type": "integer" },
+            "notes": {
+              "type": "object",
+              "description": "Localized text with language codes as keys",
+              "properties": {
+                "en": { "type": "string", "description": "English" },
+                "hr": { "type": "string", "description": "Croatian" },
+                "de": { "type": "string", "description": "German" },
+                "it": { "type": "string", "description": "Italian" },
+                "sl": { "type": "string", "description": "Slovenian" }
+              }
+            }
+          }
+        },
+        "advance_notice_required": { "type": "boolean" },
+        "welcome_kit": {
+          "type": "array",
+          "items": { "type": "string" },
+          "example": ["bed", "bowls", "cookie", "toy", "towel"]
+        },
+        "allowed_areas": { "type": "array", "items": { "type": "string" } },
+        "restricted_areas": { "type": "array", "items": { "type": "string" } },
+        "dog_beach_nearby": { "type": "boolean" },
+        "guide_dogs_free": { "type": "boolean" }
+      }
+    },
+
+    "services": {
+      "type": "object",
+      "description": "Additional services",
+      "properties": {
+        "concierge": { "type": "boolean" },
+        "laundry": { "type": "boolean" },
+        "ironing": { "type": "boolean" },
+        "hairdresser": { "type": "boolean" },
+        "souvenir_shop": { "type": "boolean" },
+        "fax_copy": { "type": "boolean" },
+        "towel_service": {"type": "boolean"},
+
+        "external_services": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "service": { "type": "string" },
+              "paid": { "type": "boolean" },
+              "reservation_required": { "type": "boolean" },
+              "contact": {
+                "type": "object",
+                "properties": {
+                  "phone": { "type": "string" },
+                  "email": { "type": "string", "format": "email" }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "accessibility": {
+      "type": "object",
+      "description": "Accessibility information for guests with special needs",
+      "properties": {
+        "wheelchair_accessible_common_areas": { "type": "boolean" },
+        "elevator": { "type": "boolean" },
+        "accessible_restaurant": { "type": "boolean" },
+        "accessible_rooms_available": { "type": "boolean" },
+        "recommended_room_type": { "type": "string" },
+        "beach_wheelchair_path": { "type": "boolean" },
+        "beach_sea_access_ramp": { "type": "boolean" },
+        "pool_lift": { "type": "boolean" },
+        "notes": {
+          "type": "object",
+          "description": "Localized text with language codes as keys",
+          "properties": {
+            "en": { "type": "string", "description": "English" },
+            "hr": { "type": "string", "description": "Croatian" },
+            "de": { "type": "string", "description": "German" },
+            "it": { "type": "string", "description": "Italian" },
+            "sl": { "type": "string", "description": "Slovenian" }
+          }
+        }
+      }
+    },
+
+    "nearby": {
+      "type": "object",
+      "description": "Nearby services and attractions",
+      "properties": {
+        "medical": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "description": "Type of medical facility.",
+                "oneOf": [
+                  { "const": "doctor", "description": "Individual doctor's office / general practitioner." },
+                  { "const": "clinic", "description": "Outpatient clinic — multiple practitioners, no overnight stay." },
+                  { "const": "hospital", "description": "Full hospital with inpatient capacity." },
+                  { "const": "emergency", "description": "24/7 emergency room / urgent-care entrance." }
+                ]
+              },
+              "name": { "type": "string" },
+              "address": { "type": "string" },
+              "phone": { "type": "string" },
+              "distance_km": { "type": "number" }
+            }
+          }
+        },
+        "transport": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": { "type": "string", "example": "tourist_train" },
+              "description": {
+                "type": "object",
+                "properties": {
+                  "hr": { "type": "string" },
+                  "en": { "type": "string" },
+                  "de": { "type": "string" },
+                  "it": { "type": "string" },
+                  "sl": { "type": "string" }
+                }
+              },
+              "external_provider": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    },
+
+    "links": {
+      "type": "array",
+      "description": "Official links — always use these instead of hardcoded info",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "description": "Link type — categorises the resource the URL points to.",
+            "oneOf": [
+              { "const": "info", "description": "Informational page on the official property website (homepage, about, gallery, etc.)." },
+              { "const": "pricelist", "description": "Pricelist or rate card document." },
+              { "const": "other", "description": "Anything that doesn't fit info/pricelist — booking pages, external/third-party sites, menus, activity programs." }
+            ]
+          },
+          "url":   { "type": "string", "format": "uri" },
+          "label": {
+            "type": "object",
+            "properties": {
+              "en": { "type": "string", "description": "English" },
+              "hr": { "type": "string", "description": "Croatian" },
+              "de": { "type": "string", "description": "German" },
+              "it": { "type": "string", "description": "Italian" },
+              "sl": { "type": "string", "description": "Slovenian" }
+            },
+            "description": "Optional display label for the link"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "property": {
+    "id": "istra_novigrad_laguna",
+    "name": "Laguna Maradiso Hotel by Aminess",
+    "type": "hotel",
+    "category": "family",
+    "stars": 4,
+    "location": {
+      "city": "Novigrad",
+      "region": "Istra",
+      "country": "Croatia",
+      "address": "Terre 4",
+      "distance_to_center_m": 1000,
+      "distance_to_beach_m": 50
+    },
+    "open_period": "seasonal",
+    "season_period": {
+      "from": "2026-04-01",
+      "to": "2026-10-31"
+    },
+    "tags": [
+      "family",
+      "wi_fi",
+      "parking",
+      "pets_allowed",
+      "beach"
+    ]
+  },
+  "operations": {
+    "reception_hours": "24/7",
+    "check_in": "15:00",
+    "check_out": "10:00",
+    "contact": {
+      "email": "reservations@aminess.com",
+      "phone": "+385 52 858 600",
+      "whatsapp": ""
+    },
+    "payment_methods": [
+      "visa",
+      "mastercard",
+      "maestro",
+      "diners",
+      "cash"
+    ]
+  },
+  "gastro_venues": [
+    {
+      "id": "istra_novigrad_la_gradela",
+      "notes": {
+        "hr": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "en": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "de": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "it": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "sl": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess."
+      }
+    },
+    {
+      "id": "istra_novigrad_laguna_lobby_bar",
+      "notes": {
+        "hr": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "en": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "de": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "it": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess.",
+        "sl": "Nearby or on-property venue for Laguna Maradiso Hotel by Aminess."
+      }
+    }
+  ],
+  "facilities": {
+    "pools": [
+      {
+        "name": "Main outdoor pool",
+        "type": "outdoor",
+        "water_type": "fresh",
+        "heated": false,
+        "hours": "09:00-19:00",
+        "for_children": true,
+        "loungers_included": true,
+        "showers": true,
+        "pool_bar": true,
+        "notes": {
+          "hr": "Seasonal pool area with family-friendly loungers.",
+          "en": "Seasonal pool area with family-friendly loungers.",
+          "de": "Seasonal pool area with family-friendly loungers.",
+          "it": "Seasonal pool area with family-friendly loungers.",
+          "sl": "Seasonal pool area with family-friendly loungers."
+        }
+      }
+    ],
+    "beach": {
+      "pebble": true,
+      "sand": false,
+      "rocky": true,
+      "concrete": true,
+      "distance_m": 50,
+      "loungers": "paid",
+      "lifeguard": true,
+      "showers": true,
+      "changing_rooms": true,
+      "beach_bar": true,
+      "water_sports": [
+        "kayak",
+        "pedalo"
+      ],
+      "pet_beach_nearby": true,
+      "wheelchair_path": true,
+      "wheelchair_sea_access": false
+    },
+    "wellness": {
+      "available": true,
+      "hours": "08:00-21:00",
+      "reservation_required": true,
+      "features": [
+        "sauna",
+        "relaxation_area",
+        "massage"
+      ],
+      "treatments": [
+        "massage",
+        "facial",
+        "body_treatment"
+      ],
+      "external_guests_allowed": true,
+      "notes": {
+        "hr": "Wellness availability follows the property's seasonal operations.",
+        "en": "Wellness availability follows the property's seasonal operations.",
+        "de": "Wellness availability follows the property's seasonal operations.",
+        "it": "Wellness availability follows the property's seasonal operations.",
+        "sl": "Wellness availability follows the property's seasonal operations."
+      }
+    },
+    "fitness": {
+      "available": true,
+      "hours": "08:00-21:00",
+      "equipment_brand": "Technogym",
+      "equipment_count": 12,
+      "min_age": 16,
+      "parental_consent_under_16": true,
+      "notes": {
+        "hr": "Fitness room for guests.",
+        "en": "Fitness room for guests.",
+        "de": "Fitness room for guests.",
+        "it": "Fitness room for guests.",
+        "sl": "Fitness room for guests."
+      }
+    },
+    "sports": [
+      {
+        "activity": "cycling",
+        "paid": false,
+        "reservation_required": false,
+        "quantity": 1,
+        "hours": "daylight"
+      }
+    ],
+    "kids": {
+      "kids_club": {
+        "available": true,
+        "name": "Aminess animation",
+        "age_from": 4,
+        "age_to": 12,
+        "hours": "10:00-18:00",
+        "features": [
+          "creative_workshops",
+          "mini_disco"
+        ]
+      },
+      "teen_zone": {
+        "available": true,
+        "name": "Game room",
+        "age_from": 10,
+        "age_to": 18,
+        "hours": "14:00-21:00",
+        "features": [
+          "table_games",
+          "console_games"
+        ]
+      },
+      "babysitting": false
+    },
+    "bikes": {
+      "rental_available": true,
+      "types": [
+        "city",
+        "mtb",
+        "electric"
+      ],
+      "bike_room": true,
+      "bike_wash": false,
+      "e_bike_charging": true,
+      "child_seats_free": false
+    },
+    "ev_charging": {
+      "available": true,
+      "stations_count": 2,
+      "paid": true
+    },
+    "parking": {
+      "available": true,
+      "type": "paid",
+      "price_per_day_eur": 5,
+      "notes": {
+        "hr": "Parking is subject to availability.",
+        "en": "Parking is subject to availability.",
+        "de": "Parking is subject to availability.",
+        "it": "Parking is subject to availability.",
+        "sl": "Parking is subject to availability."
+      }
+    },
+    "garage": {
+      "available": false,
+      "type": "paid_external",
+      "price_per_day_eur": 0,
+      "notes": {
+        "hr": "Garage is not listed as a core facility for this generated record.",
+        "en": "Garage is not listed as a core facility for this generated record.",
+        "de": "Garage is not listed as a core facility for this generated record.",
+        "it": "Garage is not listed as a core facility for this generated record.",
+        "sl": "Garage is not listed as a core facility for this generated record."
+      }
+    }
+  },
+  "activity_programs": [
+    {
+      "id": "istra_novigrad_laguna_summer_animation",
+      "notes": {
+        "hr": "Seasonal Aminess animation and activity program.",
+        "en": "Seasonal Aminess animation and activity program.",
+        "de": "Seasonal Aminess animation and activity program.",
+        "it": "Seasonal Aminess animation and activity program.",
+        "sl": "Seasonal Aminess animation and activity program."
+      }
+    }
+  ],
+  "pets": {
+    "allowed": true,
+    "max_per_unit": 1,
+    "price": {
+      "from": 15,
+      "to": 25,
+      "notes": {
+        "hr": "Pet fee varies by season and accommodation type.",
+        "en": "Pet fee varies by season and accommodation type.",
+        "de": "Pet fee varies by season and accommodation type.",
+        "it": "Pet fee varies by season and accommodation type.",
+        "sl": "Pet fee varies by season and accommodation type."
+      }
+    },
+    "advance_notice_required": true,
+    "welcome_kit": [
+      "water_bowl"
+    ],
+    "allowed_areas": [
+      "terraces",
+      "selected_paths"
+    ],
+    "restricted_areas": [
+      "indoor_restaurants",
+      "pools",
+      "wellness"
+    ],
+    "dog_beach_nearby": true,
+    "guide_dogs_free": true
+  },
+  "services": {
+    "concierge": true,
+    "laundry": true,
+    "ironing": true,
+    "hairdresser": false,
+    "souvenir_shop": true,
+    "fax_copy": true,
+    "towel_service": true,
+    "external_services": []
+  },
+  "accessibility": {
+    "wheelchair_accessible_common_areas": true,
+    "elevator": true,
+    "accessible_restaurant": true,
+    "accessible_rooms_available": true,
+    "recommended_room_type": "Accessible room on request",
+    "beach_wheelchair_path": true,
+    "beach_sea_access_ramp": false,
+    "pool_lift": false,
+    "notes": {
+      "hr": "Accessible units and exact routes should be confirmed before booking.",
+      "en": "Accessible units and exact routes should be confirmed before booking.",
+      "de": "Accessible units and exact routes should be confirmed before booking.",
+      "it": "Accessible units and exact routes should be confirmed before booking.",
+      "sl": "Accessible units and exact routes should be confirmed before booking."
+    }
+  },
+  "nearby": {
+    "medical": [
+      {
+        "type": "clinic",
+        "name": "Novigrad clinic",
+        "address": "Novigrad",
+        "phone": "+385 52 858 600",
+        "distance_km": 2.0
+      }
+    ],
+    "transport": [
+      {
+        "type": "local_transport",
+        "description": {
+          "hr": "Local transport connects Laguna Maradiso Hotel by Aminess with the nearest town center.",
+          "en": "Local transport connects Laguna Maradiso Hotel by Aminess with the nearest town center.",
+          "de": "Local transport connects Laguna Maradiso Hotel by Aminess with the nearest town center.",
+          "it": "Local transport connects Laguna Maradiso Hotel by Aminess with the nearest town center.",
+          "sl": "Local transport connects Laguna Maradiso Hotel by Aminess with the nearest town center."
+        },
+        "external_provider": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "type": "info",
+      "url": "https://www.aminess.com/hr/smjestaj/hoteli-i-resorti/novigrad/aminess-laguna-hotel/",
+      "label": {
+        "hr": "Official Aminess page",
+        "en": "Official Aminess page",
+        "de": "Official Aminess page",
+        "it": "Official Aminess page",
+        "sl": "Official Aminess page"
+      }
+    }
+  ],
+  "units": [
+    {
+      "id": "istra_novigrad_laguna:unit:standard_double_room",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Standard dvokrevetna soba",
+        "en": "Standard double room",
+        "de": "Standard double room",
+        "it": "Standard double room",
+        "sl": "Standard double room"
+      },
+      "type": "double",
+      "size_m2": {
+        "min": 20,
+        "max": 24
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 2,
+        "min_adults": 1,
+        "max_adults": 2,
+        "min_children": 0,
+        "max_children": 1,
+        "standard_total": 2
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "none"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "is_extra_bed": false,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "hr": "",
+                "en": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            }
+          ]
+        }
+      ],
+      "view": "park",
+      "has_balcony": false,
+      "features": [
+        "air_conditioning",
+        "wifi",
+        "tv",
+        "safe",
+        "hairdryer",
+        "minibar"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "limited_number_of_units_subject_to_availability",
+        "door_width_cm": 84,
+        "recommended_for_mobility_issues": true
+      }
+    },
+    {
+      "id": "istra_novigrad_laguna:unit:family_room",
+      "unit_category": "hotel_room",
+      "name": {
+        "hr": "Obiteljska soba",
+        "en": "Family room",
+        "de": "Family room",
+        "it": "Family room",
+        "sl": "Family room"
+      },
+      "type": "family",
+      "size_m2": {
+        "min": 28,
+        "max": 38
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 4,
+        "min_adults": 1,
+        "max_adults": 3,
+        "min_children": 0,
+        "max_children": 3,
+        "standard_total": 3
+      },
+      "layout": {
+        "bedrooms": {
+          "from": 1,
+          "to": 2
+        },
+        "bathrooms": {
+          "from": 1,
+          "to": 1
+        },
+        "toilets": {
+          "from": 0,
+          "to": 0
+        },
+        "living_area": "living_room_only"
+      },
+      "bed_distribution": [
+        {
+          "room": "bedroom_1",
+          "beds": [
+            {
+              "type": "double_or_twin",
+              "quantity": 1,
+              "is_extra_bed": false,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "hr": "",
+                "en": "",
+                "de": "",
+                "it": "",
+                "sl": ""
+              }
+            },
+            {
+              "type": "sofa_bed",
+              "quantity": 1,
+              "is_extra_bed": true,
+              "bed_size": {
+                "width": "",
+                "length": ""
+              },
+              "notes": {
+                "hr": "Sofa bed supports family occupancy.",
+                "en": "Sofa bed supports family occupancy.",
+                "de": "Sofa bed supports family occupancy.",
+                "it": "Sofa bed supports family occupancy.",
+                "sl": "Sofa bed supports family occupancy."
+              }
+            }
+          ]
+        }
+      ],
+      "view": "partial_sea",
+      "has_balcony": true,
+      "features": [
+        "balcony",
+        "air_conditioning",
+        "wifi",
+        "tv",
+        "safe",
+        "hairdryer",
+        "minibar",
+        "baby_cot"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units",
+        "door_width_cm": 80,
+        "recommended_for_mobility_issues": false
+      }
+    }
+  ]
+}

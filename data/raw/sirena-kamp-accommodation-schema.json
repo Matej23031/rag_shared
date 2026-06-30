@@ -1,0 +1,817 @@
+{
+  "property": {
+    "id": "istra_novigrad_sirena_camp",
+    "name": "Aminess Planet Camping Sirena Pitches",
+    "type": "camp",
+    "category": "family",
+    "stars": 4,
+    "location": {
+      "city": "Novigrad",
+      "region": "Istra",
+      "country": "Croatia",
+      "address": "Terre 6",
+      "coordinates": {
+        "lat": 45.315334,
+        "lng": 13.576203
+      },
+      "distance_to_center_m": 1000,
+      "distance_to_beach_m": null
+    },
+    "open_period": "year_round",
+    "season_period": {
+      "from": "01.04. 2026.",
+      "to": "01.11.2026."
+    },
+    "tags": [
+      "pitch",
+      "power",
+      "water",
+      "drainage",
+      "site_by_sea",
+      "site_wood_part",
+      "first_aid",
+      "supermarket",
+      "wi_fi",
+      "camper_parking",
+      "camper_service",
+      "mobile_hire",
+      "fittness",
+      "wellness",
+      "massage_parloue",
+      "car_rental",
+      "private_beach",
+      "hear_dresser",
+      "newspapers",
+      "pets_allowed",
+      "dog_shower",
+      "sanitarije",
+      "sanitarije_disabled",
+      "laundry_service",
+      "cold_water_showers",
+      "hote_cold_water_showers",
+      "hot_cold_water_sinks",
+      "chemical_discharge",
+      "main_restaurant",
+      "caffe_bar",
+      "beach_club",
+      "mini_golf",
+      "tennis",
+      "walking_paths",
+      "water_sports",
+      "animation",
+      "volley_ball"
+    ]
+  },
+  "operations": {
+    "reception_hours": "24\/7",
+    "check_in": "12:00",
+    "check_out": "12:00",
+    "contact": {
+      "email": "sirena@aminess.com",
+      "phone": "+38552858670",
+      "whatsapp": ""
+    }
+  },
+  "pitches": [
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_bella_vista",
+      "name": {
+        "hr": "Parcela Bella Vista",
+        "en": "Pitch Bella Vista",
+        "de": "Parzelle Bella Vista",
+        "it": "Piazzola Bella Vista",
+        "sl": "Parcela Bella Vista"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 100
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "partial",
+      "electricity_amps": 16,
+      "water_connection": true,
+      "drainage_connection": true,
+      "view": "garden",
+      "distance_to_sea_m": {
+        "min": null,
+        "max": null
+      },
+      "features": [
+        "facility_power",
+        "facility_water",
+        "facility_drainage"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "camper",
+        "tent",
+        "motor_tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_comfort",
+      "name": {
+        "hr": "Parcela Comfort",
+        "en": "Pitch Comfort",
+        "de": "Parzelle Comfort",
+        "it": "Piazzola Comfort",
+        "sl": "Parcela Comfort"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 100
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "full",
+      "electricity_amps": 16,
+      "view": "garden",
+      "distance_to_sea_m": {
+        "min": null,
+        "max": null
+      },
+      "features": [
+        "facility_power"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "motor_tent",
+        "camper",
+        "tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_luxury_mare",
+      "name": {
+        "hr": "Parcela Luxury Mare",
+        "en": "Pitch Luxury Mare",
+        "de": "Parzelle Luxury Mare",
+        "it": "Piazzola Luxury Mare",
+        "sl": "Parcela Luxury Mare"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 110
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "none",
+      "electricity_amps": 16,
+      "water_connection": true,
+      "drainage_connection": true,
+      "view": "garden",
+      "distance_to_sea_m": {
+        "min": null,
+        "max": null
+      },
+      "features": [
+        "facility_power",
+        "facility_water",
+        "facility_drainage"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "camper",
+        "tent",
+        "motor_tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_luxury_sea_view",
+      "name": {
+        "hr": "Parcela Luxury Sea View",
+        "en": "Pitch Luxury Sea View",
+        "de": "Parzelle Luxury Sea View",
+        "it": "Piazzola Luxury Sea View",
+        "sl": "Parcela Luxury Sea View"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 110
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "none",
+      "electricity_amps": 16,
+      "water_connection": true,
+      "drainage_connection": true,
+      "view": "sea",
+      "distance_to_sea_m": {
+        "min": 1,
+        "max": 5
+      },
+      "features": [
+        "facility_power",
+        "facility_water",
+        "facility_drainage"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "camper",
+        "tent",
+        "motor_tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_sirena_mare",
+      "name": {
+        "hr": "Parcele Sirena Mare",
+        "en": "Pitch Sirena Mare",
+        "de": "Parzelle Sirena Mare",
+        "it": "Piazzola Sirena Mare",
+        "sl": "Parcela Sirena Mare"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 100
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "partial",
+      "electricity_amps": 16,
+      "view": "partial_sea",
+      "distance_to_sea_m": {
+        "min": 1,
+        "max": 5
+      },
+      "features": [
+        "facility_power"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "camper",
+        "tent",
+        "motor_tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_standard",
+      "name": {
+        "hr": "Parcela Standard",
+        "en": "Pitch Standard",
+        "de": "Parzelle Standard",
+        "it": "Piazzola Standard",
+        "sl": "Parcela Standard"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 100
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "partial",
+      "electricity_amps": 16,
+      "view": "garden",
+      "distance_to_sea_m": {
+        "min": null,
+        "max": null
+      },
+      "features": [
+        "facility_power"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "camper",
+        "tent",
+        "motor_tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_superior",
+      "name": {
+        "hr": "Parcela Superior",
+        "en": "Pitch Superior",
+        "de": "Parzelle Superior",
+        "it": "Piazzola Superior",
+        "sl": "Parcela Superior"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 100
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "full",
+      "electricity_amps": 16,
+      "view": "garden",
+      "distance_to_sea_m": {
+        "min": null,
+        "max": null
+      },
+      "features": [
+        "facility_power"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "camper",
+        "tent",
+        "motor_tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_camp:pitch:pitch_superior_mare",
+      "name": {
+        "hr": "Parcele Superior Mare",
+        "en": "Pitch Superior Mare",
+        "de": "Parzelle Superior Mare",
+        "it": "Piazzola Superior Mare",
+        "sl": "Parcela Superior Mare"
+      },
+      "size_m2": {
+        "min": null,
+        "max": 100
+      },
+      "occupancy": {
+        "min_total": 1,
+        "max_total": 9
+      },
+      "terrain_type": "gravel",
+      "shade_level": "full",
+      "electricity_amps": 16,
+      "view": "garden",
+      "distance_to_sea_m": {
+        "min": null,
+        "max": null
+      },
+      "features": [
+        "facility_power"
+      ],
+      "allowed_equipment": [
+        "auto_caravan",
+        "auto_tent",
+        "camper",
+        "tent",
+        "motor_tent"
+      ],
+      "accessibility": {
+        "wheelchair_accessible": "no_units"
+      }
+    }
+  ],
+  "gastro_venues": [
+    {
+      "id": "istra_novigrad_maestral_oliveto_ala_carte_restoran",
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_gusto_bar",
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_la_gradela",
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    {
+      "id": "istra_novigrad_maestral_punto_mare_bar",
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    },
+    {
+      "id": "istra_novigrad_sirena_oleandar_bar",
+      "notes": {
+        "en": "",
+        "hr": "",
+        "de": "",
+        "it": "",
+        "sl": ""
+      }
+    }
+  ],
+  "facilities": {
+    "pools": [
+      {
+        "name": "Punto Mare Pool",
+        "type": "outdoor",
+        "water_type": "sea",
+        "hours": "",
+        "length_m": null,
+        "depth_m": null,
+        "width_m": null,
+        "square_meters": null,
+        "loungers_included": true,
+        "changing_rooms": true,
+        "pool_bar": true,
+        "accessibility_note": "30cm step with handrail",
+        "notes": {
+          "en": "",
+          "hr": "",
+          "de": "",
+          "it": "",
+          "sl": ""
+        }
+      },
+      {
+        "name": "Indoor SPA Pool Maestral",
+        "type": "indoor",
+        "water_type": "heated_sea",
+        "heated": true,
+        "hours": "08:00-20:00",
+        "length_m": 25,
+        "depth_m": null,
+        "width_m": null,
+        "square_meters": null,
+        "for_children": true,
+        "loungers_included": true,
+        "showers": true,
+        "changing_rooms": true,
+        "accessibility_note": "Ramp at wellness entrance, stairs into pool",
+        "notes": {
+          "en": "",
+          "hr": "",
+          "de": "",
+          "it": "",
+          "sl": ""
+        }
+      }
+    ],
+    "beach": {
+      "pebble": true,
+      "distance_m": 10,
+      "loungers": "paid",
+      "lifeguard": true,
+      "showers": true,
+      "changing_rooms": true,
+      "beach_bar": true,
+      "water_sports": [
+        "windsurfing",
+        "banana",
+        "jet_ski",
+        "parasailing",
+        "crazy_ufo",
+        "tube",
+        "kayak",
+        "pedalo"
+      ],
+      "pet_beach_nearby": true,
+      "wheelchair_path": true
+    },
+    "wellness": {
+      "available": true,
+      "hours": "08:00-21:00",
+      "contact": {
+        "phone": "+385 52 858 650",
+        "email": "wellness@aminess.com"
+      },
+      "reservation_required": true,
+      "features": [
+        "finnish_sauna",
+        "turkish_bath",
+        "bio_sauna",
+        "jacuzzi",
+        "ice_fountain",
+        "relaxation_area"
+      ],
+      "treatments": [
+        "massage",
+        "holistic_massage",
+        "facial",
+        "body_treatment",
+        "manicure",
+        "pedicure",
+        "vip_couple_spa"
+      ],
+      "external_guests_allowed": true,
+      "notes": {
+        "en": "In the neighboring Aminess Vival Maestral Hotel",
+        "hr": "U susjednom hotelu Aminess Vival Maestral",
+        "de": "Im benachbarten Aminess Vival Maestral Hotel",
+        "it": "Nel vicino Aminess Vival Maestral Hotel",
+        "sl": "V sosednjem hotelu Aminess Vival Maestral"
+      }
+    },
+    "fitness": {
+      "available": true,
+      "hours": "08:00-21:00",
+      "equipment_brand": "Technogym",
+      "equipment_count": 30,
+      "min_age": 16,
+      "parental_consent_under_16": true,
+      "notes": {
+        "en": "In the neighboring Aminess Vival Maestral Hotel",
+        "hr": "U susjednom hotelu Aminess Vival Maestral",
+        "de": "Im benachbarten Aminess Vival Maestral Hotel",
+        "it": "Nel vicino Aminess Vival Maestral Hotel",
+        "sl": "V sosednjem hotelu Aminess Vival Maestral"
+      }
+    },
+    "sports": [
+      {
+        "activity": "tennis",
+        "paid": true,
+        "reservation_required": true,
+        "quantity": 16,
+        "hours": ""
+      },
+      {
+        "activity": "football_grass",
+        "paid": true,
+        "reservation_required": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "football_synthetic",
+        "paid": true,
+        "reservation_required": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "mini_golf",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "trampoline",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "table_tennis",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      },
+      {
+        "activity": "electric_scooter",
+        "paid": true,
+        "quantity": null,
+        "hours": ""
+      }
+    ],
+    "kids": {
+      "kids_club": {
+        "available": true,
+        "name": "Mirami Fun Factory",
+        "age_from": 4,
+        "age_to": 10,
+        "hours": "09:00-12:00, 13:00-19:00",
+        "features": [
+          "art_room",
+          "space_room",
+          "lego_room",
+          "playdough_room",
+          "softplay",
+          "climbing_wall",
+          "kids_cinema",
+          "mini_disco",
+          "carnival_party",
+          "balloon_party"
+        ]
+      },
+      "teen_zone": {
+        "available": true,
+        "name": "Game Room",
+        "age_from": 10,
+        "age_to": 18,
+        "hours": "13:00-21:00",
+        "features": [
+          "playstation5",
+          "nintendo",
+          "playwall",
+          "billiards",
+          "foosball",
+          "table_tennis",
+          "darts"
+        ]
+      }
+    },
+    "bikes": {
+      "rental_available": true,
+      "types": [
+        "city",
+        "mtb",
+        "electric"
+      ]
+    },
+    "ev_charging": {
+      "stations_count": null
+    }
+  },
+  "pets": {
+    "allowed": true,
+    "max_per_unit": 4,
+    "price": {
+      "from": 6,
+      "to": 10,
+      "notes": {
+        "en": "Pet fee varies depending on the period.",
+        "hr": "Cijena ovisi o razdoblju.",
+        "de": "Der Preis variiert je nach Zeitraum.",
+        "it": "Il prezzo varia in base al periodo.",
+        "sl": "Cena je odvisna od obdobja."
+      }
+    },
+    "advance_notice_required": true,
+    "allowed_areas": [
+      "restaurant_terrace",
+      "alacarte_terrace",
+      "cafe_terraces",
+      "pet_shower"
+    ],
+    "restricted_areas": [
+      "indoor_restaurants",
+      "pools",
+      "wellness",
+      "spa"
+    ],
+    "dog_beach_nearby": true,
+    "guide_dogs_free": true
+  },
+  "services": {
+    "concierge": true,
+    "laundry": true,
+    "ironing": true,
+    "hairdresser": true,
+    "souvenir_shop": true,
+    "fax_copy": true
+  },
+  "accessibility": {
+    "wheelchair_accessible_common_areas": true,
+    "elevator": true,
+    "accessible_restaurant": true,
+    "recommended_room_type": "",
+    "beach_wheelchair_path": true,
+    "notes": {
+      "en": "",
+      "hr": "",
+      "de": "",
+      "it": "",
+      "sl": ""
+    }
+  },
+  "nearby": {
+    "medical": [
+      {
+        "type": "doctor",
+        "name": "Dr. Grguri\u0107",
+        "address": "Tere 4, Hotel Laguna, 52466 Novigrad",
+        "phone": "+385 52 757 119",
+        "distance_km": 0.5
+      },
+      {
+        "type": "clinic",
+        "name": "Ambulanta Novigrad",
+        "address": "Ri\u017eanskog placita 2, Novigrad",
+        "phone": "+385 52 417 339",
+        "distance_km": 0.5
+      }
+    ],
+    "transport": [
+      {
+        "type": "tourist_train",
+        "description": {
+          "hr": "Vozi od hotela do centra Novigrada",
+          "en": "Runs from hotel to Novigrad center",
+          "de": "F\u00e4hrt vom Hotel ins Zentrum von Novigrad",
+          "it": "Collega l\u2019hotel al centro di Novigrad",
+          "sl": "Vozi od hotela do sredi\u0161\u010da Novigrada"
+        },
+        "external_provider": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "type": "info",
+      "url": "https:\/\/www.aminess.com\/hr\/smjestaj\/hoteli-i-resorti\/novigrad\/aminess-maestral-hotel\/",
+      "label": {
+        "en": "Website",
+        "hr": "Website",
+        "de": "Website",
+        "it": "Website",
+        "sl": "Website"
+      }
+    },
+    {
+      "type": "info",
+      "url": "https:\/\/www.aminess.com\/en\/rooms\/?accommodation_id=532",
+      "label": {
+        "en": "Booking",
+        "hr": "Booking",
+        "de": "Booking",
+        "it": "Booking",
+        "sl": "Booking"
+      }
+    },
+    {
+      "type": "pricelist",
+      "url": "https:\/\/flare.shape404.agency\/aminess\/documents\/a1bcda0dc238afe16b4653d8a60835fb\/Sport_kucica_skupno_2026_210x297mm.pdf",
+      "label": {
+        "en": "Sportpricelist",
+        "hr": "Sportpricelist",
+        "de": "Sportpricelist",
+        "it": "Sportpricelist",
+        "sl": "Sportpricelist"
+      }
+    },
+    {
+      "type": "info",
+      "url": "https:\/\/discover.aminess.com\/hr\/aminess-maestral-hotel\/wellness",
+      "label": {
+        "en": "Wellness",
+        "hr": "Wellness",
+        "de": "Wellness",
+        "it": "Wellness",
+        "sl": "Wellness"
+      }
+    },
+    {
+      "type": "info",
+      "url": "https:\/\/discover.aminess.com\/hr\/aminess-maestral-hotel\/weekly-activities",
+      "label": {
+        "en": "Weeklyactivities",
+        "hr": "Weeklyactivities",
+        "de": "Weeklyactivities",
+        "it": "Weeklyactivities",
+        "sl": "Weeklyactivities"
+      }
+    },
+    {
+      "type": "info",
+      "url": "https:\/\/campsabout.com\/map\/sirena",
+      "label": {
+        "en": "Campingmap",
+        "hr": "Mapakampa",
+        "de": "Campingplatzkarte",
+        "it": "Mappadelcampeggio",
+        "sl": "Mapakampa"
+      }
+    }
+  ]
+}
