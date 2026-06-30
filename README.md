@@ -14,6 +14,87 @@ OpenAI is used for structured query planning, embeddings, and evidence-grounded 
 - An OpenAI API key for embedding, planning, and answer generation paths. (`src/stayquery/openai_client.py`, `src/stayquery/ingest.py`)
 - Aminess API settings when syncing shared source data directly from the external API. (`src/stayquery/source_api.py`, `src/stayquery/config.py`)
 
+## Quick Start za kolegicu
+
+Ovo je najkraći Windows/PowerShell put od svježeg checkouta do RAG pitanja za Korčulu.
+Prije početka treba imati instaliran Docker Desktop i `uv`, te treba imati OpenAI API key i
+Aminess `client_id` / `client_key`. Tajne se upisuju samo u lokalni `.env`, nikad u Git.
+
+Clone i ulazak u projekt:
+
+```powershell
+git clone https://github.com/Matej23031/rag_shared.git
+cd rag_shared
+```
+
+Ako je projekt preuzet kao ZIP umjesto clonea, uđi u folder koji sadrži `pyproject.toml`,
+`README.md` i `.env.example`.
+
+Napravi lokalni `.env`:
+
+```powershell
+Copy-Item .env.example .env
+notepad .env
+```
+
+U `.env` popuni najmanje ove vrijednosti:
+
+```env
+OPENAI_API_KEY=OVDJE_IDE_OPENAI_KEY
+AMINESS_API_BASE_URL=https://webservices.aminess.com
+AMINESS_API_CLIENT_ID=OVDJE_IDE_AMINESS_CLIENT_ID
+AMINESS_API_CLIENT_KEY=OVDJE_IDE_AMINESS_CLIENT_KEY
+AMINESS_API_LISTING_PATH=/api/v1/knowledge-base/listing
+AMINESS_API_ITEM_PATH=/api/v1/knowledge-base/item
+```
+
+Ne treba ručno vaditi `access_token`: `stayquery sync-api` ga dobije automatski preko
+`AMINESS_API_CLIENT_ID` i `AMINESS_API_CLIENT_KEY`. Ako netko već ima gotov kratkotrajni bearer
+token, može ga umjesto toga staviti u `AMINESS_API_KEY`.
+
+Instaliraj Python/dependencyje kroz `uv`:
+
+```powershell
+$env:UV_CACHE_DIR=".uv-cache"
+$env:UV_PYTHON_INSTALL_DIR=".uv-python"
+uv python install 3.12 --install-dir .uv-python --no-registry
+$env:UV_PYTHON=(Resolve-Path ".uv-python/cpython-3.12.13-windows-x86_64-none/python.exe").Path
+uv sync --all-extras --managed-python
+```
+
+Pokreni bazu i migracije:
+
+```powershell
+docker compose up -d postgres qdrant
+uv run --managed-python stayquery db upgrade
+```
+
+Povuci Korčulu iz Aminess API-ja i napravi full ingest s embeddingom:
+
+```powershell
+uv run --managed-python stayquery sync-api --destination korcula --out data/korcula
+```
+
+Za provjeru bez OpenAI embeddinga može se koristiti `--skip-vector`, ali tada RAG/vector test
+nije kompletan:
+
+```powershell
+uv run --managed-python stayquery sync-api --destination korcula --out data/korcula --skip-vector
+```
+
+Testiraj RAG/LLM odgovore:
+
+```powershell
+uv run --managed-python stayquery ask "Koji su objekti dostupni na Korčuli?"
+uv run --managed-python stayquery ask "Koji smještaj na Korčuli je najbolji za obitelj s djecom?"
+uv run --managed-python stayquery ask "Ima li Aminess Port9 restoran ili bar?"
+```
+
+Očekivani dobar znak: odgovor spominje konkretne objekte iz podataka i ima citate u obliku
+`neki-file.json#section`. Ako Docker javi da se ne može spojiti na engine, prvo pokreni Docker
+Desktop. Ako ingest kaže da nedostaje `OPENAI_API_KEY`, provjeri `.env` i ponovno pokreni
+komandu iz istog project foldera.
+
 ## Local Setup
 
 On Windows, the existing workflow uses repo-local uv cache directories: (`README.md`, `pyproject.toml`)
