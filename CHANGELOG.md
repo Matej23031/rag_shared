@@ -4,6 +4,7 @@ All notable changes to Stayquery documentation and project behavior should be re
 
 ## Unreleased
 
+- Added `POST /polyai/ask`, a compact RAG endpoint for local PolyAI/Poly ADK action tests that returns `answer`, `sources`, `fallback_reason`, `warnings`, and `query_run_id`. (`src/stayquery/api.py`, `tests/test_api.py`, documentation)
 - Added a Windows quick start in the README for colleagues running Korcula API sync, ingest, and RAG smoke questions from a fresh checkout. (`README.md`)
 - Added `stayquery sync-api` for syncing Korcula records from the external Aminess API into ignored local JSON files before reusing the normal ingest validation and optional vector indexing path. (`src/stayquery/source_api.py`, `src/stayquery/cli.py`, `.gitignore`, tests, documentation)
 - Updated the answer prompt to `answer-v2` with supported-language responses for Croatian, English, German, Italian, and Slovenian, localized no-evidence answers, unsupported-language refusal, complete-list answers that may exceed five bullets, and all associated gastro venues for hotel or camp questions unless the query explicitly asks for a specific subset. Generic restaurant, dining, food, or gastro wording is treated as all associated gastro venues. (`src/stayquery/openai_client.py`, `src/stayquery/service.py`, `tests/test_answer_prompt.py`, documentation)

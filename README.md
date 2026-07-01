@@ -95,6 +95,40 @@ Očekivani dobar znak: odgovor spominje konkretne objekte iz podataka i ima cita
 Desktop. Ako ingest kaže da nedostaje `OPENAI_API_KEY`, provjeri `.env` i ponovno pokreni
 komandu iz istog project foldera.
 
+Za lokalni PolyAI ADK test pokreni Stayquery API:
+
+```powershell
+uv run --managed-python stayquery serve --host 127.0.0.1 --port 8000
+```
+
+PolyAI action/webhook može zvati compact endpoint:
+
+```text
+POST http://127.0.0.1:8000/polyai/ask
+```
+
+Body može biti jedan od ovih oblika:
+
+```json
+{ "query": "Koji su objekti dostupni na Korčuli?" }
+```
+
+```json
+{ "message": "Ima li Aminess Port9 restoran ili bar?" }
+```
+
+Odgovor ima jednostavan oblik za čitanje u voice/chat flowu:
+
+```json
+{
+  "answer": "Tekst koji PolyAI može pročitati korisniku.",
+  "sources": ["source.json#section"],
+  "fallback_reason": null,
+  "warnings": [],
+  "query_run_id": "..."
+}
+```
+
 ## Local Setup
 
 On Windows, the existing workflow uses repo-local uv cache directories: (`README.md`, `pyproject.toml`)

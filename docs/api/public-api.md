@@ -54,9 +54,40 @@ Response body is an `AnswerBundle` with `query_run_id`, original query, one hybr
 
 If the RAG layer raises `StayqueryError`, the API returns HTTP 503 with the error text in `detail`. (`src/stayquery/api.py`, `tests/test_api.py`)
 
+### `POST /polyai/ask`
+
+Runs the same RAG flow as `/ask`, but returns a compact response that is easier for PolyAI
+actions or local Poly ADK chat tests to consume. (`src/stayquery/api.py`, `tests/test_api.py`)
+
+Request body can use `query`, `message`, or `text`:
+
+```json
+{
+  "query": "Koji su objekti dostupni na Korčuli?",
+  "metadata": {
+    "conversation_id": "optional"
+  }
+}
+```
+
+Response body:
+
+```json
+{
+  "answer": "Tekst odgovora koji agent može pročitati korisniku.",
+  "sources": ["port9.json#property"],
+  "fallback_reason": null,
+  "warnings": [],
+  "query_run_id": "run-id"
+}
+```
+
+If the request does not include `query`, `message`, or `text`, the API returns HTTP 422.
+If the RAG layer raises `StayqueryError`, the endpoint returns HTTP 503. (`src/stayquery/api.py`, `tests/test_api.py`)
+
 ## Service Requirements
 
-`POST /ask`, `stayquery ask`, and `stayquery eval` require reachable Postgres and OpenAI credentials. Vector retrieval also requires Qdrant when vector evidence is expected. (`src/stayquery/service.py`, `src/stayquery/openai_client.py`, `src/stayquery/vector.py`, `src/stayquery/config.py`)
+`POST /ask`, `POST /polyai/ask`, `stayquery ask`, and `stayquery eval` require reachable Postgres and OpenAI credentials. Vector retrieval also requires Qdrant when vector evidence is expected. (`src/stayquery/service.py`, `src/stayquery/openai_client.py`, `src/stayquery/vector.py`, `src/stayquery/config.py`)
 
 Needs verification: the HTTP API currently has no authentication, authorization, rate limit, request logging, or production CORS policy in inspected files. (`src/stayquery/api.py`, `docs/security/auth.md`)
 

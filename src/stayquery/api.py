@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import Literal
+from typing import Any, Literal
 
 from fastapi import FastAPI, HTTPException, status
 from pydantic import BaseModel, ConfigDict, Field
@@ -17,6 +17,33 @@ class AskRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     query: str = Field(min_length=1)
+
+
+class PolyAIAskRequest(BaseModel):
+    """PolyAI-friendly request body for one RAG lookup."""
+
+    model_config = ConfigDict(extra="allow")
+
+    query: str | None = Field(default=None, min_length=1)
+    message: str | None = Field(default=None, min_length=1)
+    text: str | None = Field(default=None, min_length=1)
+    metadata: dict[str, Any] = Field(default_factory=dict)
+
+    def query_text(self) -> str:
+        for candidate in (self.query, self.message, self.text):
+            if candidate and candidate.strip():
+                return candidate.strip()
+        raise ValueError("One of query, message, or text is required.")
+
+
+class PolyAIAskResponse(BaseModel):
+    """Compact response shape that is easy for PolyAI actions to consume."""
+
+    answer: str
+    sources: list[str] = Field(default_factory=list)
+    fallback_reason: str | None = None
+    warnings: list[str] = Field(default_factory=list)
+    query_run_id: str
 
 
 class HealthResponse(BaseModel):
@@ -49,6 +76,36 @@ def create_app() -> FastAPI:
                 status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
                 detail=str(exc),
             ) from exc
+
+    @api.post("/polyai/ask", response_model=PolyAIAskResponse)
+    def polyai_ask(request: PolyAIAskRequest) -> PolyAIAskResponse:
+        try:
+            query = request.query_text()
+        except ValueError as exc:
+            raise HTTPException(
+                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+                detail=str(exc),
+            ) from exc
+
+        try:
+            bundle = answer_query(query)
+        except StayqueryError as exc:
+            raise HTTPException(
+                status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
+                detail=str(exc),
+            ) from exc
+
+        sources = [
+            f"{hit.source_file}#{hit.section_path}"
+            for hit in bundle.answer.hits
+        ]
+        return PolyAIAskResponse(
+            answer=bundle.answer.answer,
+            sources=list(dict.fromkeys(sources)),
+            fallback_reason=bundle.fallback_reason,
+            warnings=bundle.warnings,
+            query_run_id=bundle.query_run_id,
+        )
 
     return api
 
