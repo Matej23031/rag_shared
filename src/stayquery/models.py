@@ -10,7 +10,6 @@ from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 class Base(DeclarativeBase):
     """Shared SQLAlchemy base that collects table metadata for migrations."""
-
     pass
 
 

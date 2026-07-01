@@ -32,8 +32,7 @@ class Settings(BaseSettings):
     sql_top_k: int = 8
     vector_top_k: int = 8
     hybrid_top_k: int = 10
-
-
+    
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
     """Load settings once so all app layers use the same configuration values."""

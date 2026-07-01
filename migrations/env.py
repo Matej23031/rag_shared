@@ -18,7 +18,6 @@ config.set_main_option("sqlalchemy.url", settings.database_url)
 
 target_metadata = Base.metadata
 
-
 def run_migrations_offline() -> None:
     context.configure(
         url=settings.database_url,
